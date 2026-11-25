@@ -167,7 +167,7 @@ registerBlockType("woo-product-slider-pro/shortcode", {
       return (
         el('div', blockProps,
           <InspectorControls>
-            <PanelBody title="Select a shortcode">
+            <PanelBody title={ __( "Select a shortcode", "woo-product-slider" ) }>
                 <PanelRow>
                   <DynamicShortcodeInput
                     attributes={attributes}
@@ -196,7 +196,7 @@ registerBlockType("woo-product-slider-pro/shortcode", {
     return (
       el('div', blockProps,
         <InspectorControls>
-            <PanelBody title="Select a shortcode">
+            <PanelBody title={ __( "Select a shortcode", "woo-product-slider" ) }>
                 <PanelRow>
                   <DynamicShortcodeInput
                     attributes={attributes}

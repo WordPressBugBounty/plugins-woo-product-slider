@@ -1421,7 +1421,7 @@ jQuery(function ($) {
 				nonce: $ex_nonce,
 			}
 		} else {
-			$('.spwps-form-result.spwps-form-success').text('No carousel selected.').show();
+			$('.spwps-form-result.spwps-form-success').text(spwps_vars.i18n.no_selection).show();
 			setTimeout(function () {
 				$('.spwps-form-result.spwps-form-success').hide().text('');
 			}, 3000);
@@ -1442,7 +1442,7 @@ jQuery(function ($) {
 				link.href = window.URL.createObjectURL(blob);
 				link.download = "woo-product-slider-pro-export-" + wpsp_time + ".json";
 				link.click();
-				$('.spwps-form-result.spwps-form-success').text('Exported successfully!').show();
+				$('.spwps-form-result.spwps-form-success').text(spwps_vars.i18n.export_success).show();
 				setTimeout(function () {
 					$('.spwps-form-result.spwps-form-success').hide().text('');
 					$('.wpsp_post_ids select').val('').trigger('chosen:updated');
@@ -1475,7 +1475,7 @@ jQuery(function ($) {
 						nonce: $im_nonce,
 					},
 					success: function (resp) {
-						$('.spwps-form-result.spwps-form-success').text('Imported successfully!').show();
+						$('.spwps-form-result.spwps-form-success').text(spwps_vars.i18n.import_success).show();
 						$this.html(this_text);
 						setTimeout(function () {
 							$('.spwps-form-result.spwps-form-success').hide().text('');
@@ -1486,7 +1486,7 @@ jQuery(function ($) {
 					},
 					error: function (resp) {
 						// console.log(resp);
-						alert('Error: something is wrong!');
+						alert(spwps_vars.i18n.import_error);
 						$('#import').val('');
 						$this.html(this_text).removeAttr("disabled")
 							.css({ 'opacity': '1' }).html(this_text);
@@ -1494,7 +1494,7 @@ jQuery(function ($) {
 				});
 			}
 		} else {
-			$('.spwps-form-result.spwps-form-success').text('No exported json file chosen.').show();
+			$('.spwps-form-result.spwps-form-success').text(spwps_vars.i18n.no_import_file).show();
 			setTimeout(function () {
 				$('.spwps-form-result.spwps-form-success').hide().text('');
 			}, 3000);

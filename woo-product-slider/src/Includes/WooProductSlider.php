@@ -72,6 +72,7 @@ class WooProductSlider {
 	 * Class Constructor.
 	 */
 	public function __construct() {
+		$this->load_text_domain();
 		// Run Frontend class.
 		new Frontend();
 		// Run Admin class.
@@ -132,6 +133,17 @@ class WooProductSlider {
 	}
 
 	/**
+	 * Register the bundled languages directory for the plugin text domain.
+	 *
+	 * Only the path is registered here; WordPress loads the translations just in time.
+	 *
+	 * @return void
+	 */
+	public function load_text_domain() {
+		load_plugin_textdomain( 'woo-product-slider', false, dirname( SP_WPS_BASENAME ) . '/languages' );
+	}
+
+	/**
 	 * Add plugin action menu
 	 *
 	 * @param array  $links menu action links.
@@ -146,7 +158,7 @@ class WooProductSlider {
 
 			array_unshift( $links, $new_links );
 
-			$links['go_pro'] = sprintf( '<a target="_blank" href="%1$s" style="color: #35b747; font-weight: 700;">Go Pro!</a>', 'https://renoproductslider.com/pricing/?ref=1' );
+			$links['go_pro'] = sprintf( '<a target="_blank" href="%1$s" style="color: #35b747; font-weight: 700;">%2$s</a>', 'https://renoproductslider.com/pricing/?ref=1', esc_html__( 'Go Pro!', 'woo-product-slider' ) );
 		}
 
 		return $links;
@@ -216,11 +228,19 @@ class WooProductSlider {
 					'readonly' => array(),
 					'value'    => array(),
 				);
-				$column_field       = '<div class="wpspro-after-copy-text"><i class="fa fa-check-circle"></i>  Shortcode  Copied to Clipboard! </div><input style="width: 270px;padding: 6px;cursor:pointer;" type="text" readonly="readonly" value="[reno_product_slider id=&quot;' . $post_id . '&quot;]"/>';
+				$column_field       = '<div class="wpspro-after-copy-text"><i class="fa fa-check-circle"></i> ' . esc_html__( 'Shortcode Copied to Clipboard!', 'woo-product-slider' ) . ' </div><input style="width: 270px;padding: 6px;cursor:pointer;" type="text" readonly="readonly" value="[reno_product_slider id=&quot;' . $post_id . '&quot;]"/>';
 				echo wp_kses( $column_field, $input_tag );
 				break;
 			case 'wps_layout':
-				$layout = ucwords( str_replace( '_layout', ' ', $layout_preset ) );
+				$layout_labels = array(
+					'slider'  => __( 'Slider', 'woo-product-slider' ),
+					'grid'    => __( 'Grid', 'woo-product-slider' ),
+					'ticker'  => __( 'Ticker', 'woo-product-slider' ),
+					'masonry' => __( 'Masonry', 'woo-product-slider' ),
+					'list'    => __( 'List', 'woo-product-slider' ),
+					'table'   => __( 'Table', 'woo-product-slider' ),
+				);
+				$layout        = isset( $layout_labels[ $layout_preset ] ) ? $layout_labels[ $layout_preset ] : ucwords( str_replace( '_layout', ' ', $layout_preset ) );
 				echo esc_html( $layout );
 				break;
 			default:
@@ -318,7 +338,8 @@ class WooProductSlider {
 			wp_safe_redirect( esc_url( admin_url( 'edit.php?post_type=' . $post->post_type ) ) );
 			exit;
 		} else {
-			wp_die( esc_html__( 'Shortcode creation failed, could not find original post: ', 'woo-product-slider' ) . esc_html( $post_id ) );
+			/* translators: %s: original slider post ID. */
+			wp_die( esc_html( sprintf( __( 'Shortcode creation failed, could not find original post: %s', 'woo-product-slider' ), $post_id ) ) );
 		}
 	}
 
@@ -366,7 +387,8 @@ class WooProductSlider {
 				admin_url( 'plugin-install.php' )
 			)
 		);
-		$outline = '<div class="error"><p>You must install and activate <a class="thickbox open-plugin-details-modal" href="' . $link . '"><strong>WooCommerce</strong></a> plugin to make the <strong>Reno Product Slider</strong> work.</p></div>';
+		/* translators: 1: WooCommerce plugin link, 2: plugin name. */
+		$outline = '<div class="error"><p>' . sprintf( esc_html__( 'You must install and activate %1$s plugin to make the %2$s work.', 'woo-product-slider' ), '<a class="thickbox open-plugin-details-modal" href="' . $link . '"><strong>WooCommerce</strong></a>', '<strong>Reno Product Slider</strong>' ) . '</p></div>';
 		echo wp_kses_post( $outline );
 	}
 

@@ -1,0 +1,17 @@
+{
+	"name": "woo-product-slider",
+	"version": "2.9.3",
+	"private": true,
+	"description": "Reno Product Slider translation and release tooling.",
+	"author": "ShapedPlugin LLC",
+	"license": "GPL-3.0-or-later",
+	"scripts": {
+		"makepot": "php -d memory_limit=3G $(which wp) i18n make-pot . languages/woo-product-slider.pot --exclude=assets,tests,test-results,playwright-report,scripts,node_modules,vendor",
+		"makemo": "wp i18n make-mo languages",
+		"makejson": "node scripts/make-json.js",
+		"package": "node build-zip.js"
+	},
+	"devDependencies": {
+		"archiver": "^7.0.1"
+	}
+}

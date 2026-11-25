@@ -47,6 +47,7 @@ class Gutenberg_Init {
 			$asset['version'],
 			true
 		);
+		wp_set_script_translations( 'woo-product-slider-free-shortcode-block', 'woo-product-slider', WP_PLUGIN_DIR . '/' . dirname( SP_WPS_BASENAME ) . '/languages' );
 
 		wp_localize_script(
 			'woo-product-slider-free-shortcode-block',
@@ -178,6 +179,6 @@ class Gutenberg_Init {
 
 		$edit_page_link = get_edit_post_link( sanitize_text_field( $attributes['shortcode'] ) );
 
-		return ' <div id="' . uniqid() . '"> <a href="' . $edit_page_link . '" target="_blank" class="sp_woo_product_slider_block_edit_button">Edit View</a>' . do_shortcode( '[reno_product_slider id="' . sanitize_text_field( $attributes['shortcode'] ) . '"]' ) . '</div>';
+		return ' <div id="' . uniqid() . '"> <a href="' . $edit_page_link . '" target="_blank" class="sp_woo_product_slider_block_edit_button">' . esc_html__( 'Edit View', 'woo-product-slider' ) . '</a>' . do_shortcode( '[reno_product_slider id="' . sanitize_text_field( $attributes['shortcode'] ) . '"]' ) . '</div>';
 	}
 }

@@ -87,14 +87,14 @@ class Dashboard_Notice {
 				<img src="<?php echo esc_url( SP_WPS_URL . 'Admin/assets/images/product-review-notice.svg' ); ?>" alt="Reno Product Slider">
 			</div>
 			<div class="sp-wps-notice-text">
-				<h3>Enjoying <strong>Reno Product Slider</strong>?</h3>
-				<p>We hope you had a wonderful experience using <strong>Reno Product Slider</strong>. Please take a moment to leave a review on <a href="https://wordpress.org/support/plugin/woo-product-slider/reviews/" target="_blank"><strong>WordPress.org</strong></a>. Your positive review will help us improve. Thanks! 😊</p>
+				<h3><?php /* translators: %s: plugin name. */ echo wp_kses_post( sprintf( esc_html__( 'Enjoying %s?', 'woo-product-slider' ), '<strong>Reno Product Slider</strong>' ) ); ?></h3>
+				<p><?php /* translators: 1: plugin name, 2: WordPress.org reviews link. */ echo wp_kses_post( sprintf( esc_html__( 'We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s. Your positive review will help us improve. Thanks! 😊', 'woo-product-slider' ), '<strong>Reno Product Slider</strong>', '<a href="https://wordpress.org/support/plugin/woo-product-slider/reviews/" target="_blank"><strong>WordPress.org</strong></a>' ) ); ?></p>
 
 				<p class="sp-wps-review-actions">
-					<a href="https://wordpress.org/support/plugin/woo-product-slider/reviews/" target="_blank" class="button button-primary notice-dismissed rate-woo-product-slider">Ok, you deserve ★★★★★</a>
-					<a href="#" class="notice-dismissed remind-me-later"><span class="dashicons dashicons-clock"></span>Nope, maybe later
+					<a href="https://wordpress.org/support/plugin/woo-product-slider/reviews/" target="_blank" class="button button-primary notice-dismissed rate-woo-product-slider"><?php esc_html_e( 'Ok, you deserve ★★★★★', 'woo-product-slider' ); ?></a>
+					<a href="#" class="notice-dismissed remind-me-later"><span class="dashicons dashicons-clock"></span><?php esc_html_e( 'Nope, maybe later', 'woo-product-slider' ); ?>
 					</a>
-					<a href="#" class="notice-dismissed never-show-again"><span class="dashicons dashicons-dismiss"></span>Never show again</a>
+					<a href="#" class="notice-dismissed never-show-again"><span class="dashicons dashicons-dismiss"></span><?php esc_html_e( 'Never show again', 'woo-product-slider' ); ?></a>
 				</p>
 			</div>
 		</div>
@@ -189,7 +189,8 @@ class Dashboard_Notice {
 		if ( 'sp_wps_shortcodes' === $screen->post_type || 'sp_wps_shortcodes_page_wps_settings' === $screen->id ) {
 
 			$url  = 'https://wordpress.org/support/plugin/woo-product-slider/reviews/';
-			$text = sprintf( wp_kses_post( 'Enjoying <strong>Reno Product Slider?</strong> Please rate us <span class="spwps-footer-text-star">★★★★★</span> <a href="%s" target="_blank">WordPress.org</a>. Your positive feedback will help us grow more. Thank you! 😊', 'woo-product-slider' ), $url );
+			/* translators: %s: WordPress.org reviews URL. */
+			$text = sprintf( wp_kses_post( __( 'Enjoying <strong>Reno Product Slider?</strong> Please rate us <span class="spwps-footer-text-star">★★★★★</span> <a href="%s" target="_blank">WordPress.org</a>. Your positive feedback will help us grow more. Thank you! 😊', 'woo-product-slider' ) ), $url );
 		}
 
 		return $text;

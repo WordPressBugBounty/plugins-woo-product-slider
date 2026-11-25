@@ -202,7 +202,7 @@ class SPF_WPSP {
 			} else {
 				$has_plugin = ' activate_brand';
 			}
-			$button_text = 'Activate Now';
+			$button_text = __( 'Activate Now', 'woo-product-slider' );
 			if ( $activate_capability && current_user_can( $activate_capability ) ) {
 				$activate_plugin_url = add_query_arg(
 					array(
@@ -549,6 +549,11 @@ class SPF_WPSP {
 						'typing_text'     => esc_html__( 'Please enter %s or more characters', 'woo-product-slider' ),
 						'searching_text'  => esc_html__( 'Searching...', 'woo-product-slider' ),
 						'no_results_text' => esc_html__( 'No results found.', 'woo-product-slider' ),
+						'import_error'    => __( 'Error: something is wrong!', 'woo-product-slider' ),
+						'no_selection'    => __( 'No carousel selected.', 'woo-product-slider' ),
+						'export_success'  => __( 'Exported successfully!', 'woo-product-slider' ),
+						'import_success'  => __( 'Imported successfully!', 'woo-product-slider' ),
+						'no_import_file'  => __( 'No exported json file chosen.', 'woo-product-slider' ),
 					),
 				)
 			);

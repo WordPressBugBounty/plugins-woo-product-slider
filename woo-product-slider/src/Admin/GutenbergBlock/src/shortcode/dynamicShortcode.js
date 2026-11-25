@@ -10,7 +10,7 @@
      <Fragment>
         {el('div', {className: 'sp-wpsp-gutenberg-shortcode editor-styles-wrapper'},
             el('select', {className: 'sp-wpsp-shortcode-selector', onChange: e => shortcodeUpdate(e), value: escapeAttribute( shortcode ) },
-                el('option', {value: escapeAttribute('0')}, escapeHTML( __( '-- Select a shortcode --', 'woo-category-slider' ))), 
+                el('option', {value: escapeAttribute('0')}, escapeHTML( __( '-- Select a shortcode --', 'woo-product-slider' ))), 
                 shortCodeList.map( shortcode => {
                     var title = (shortcode.title.length > 35) ? shortcode.title.substring(0,30) + '.... #(' + shortcode.id + ')' : shortcode.title + ' #(' + shortcode.id + ')';
                     return el('option', {value: escapeAttribute( shortcode.id.toString() ), key: escapeAttribute( shortcode.id.toString() )}, escapeHTML( title ) )

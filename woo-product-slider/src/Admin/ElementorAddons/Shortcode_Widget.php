@@ -134,7 +134,7 @@ class Shortcode_Widget extends \Elementor\Widget_Base {
 		$sp_wpsp_shortcode = $settings['sp_product_slider_pro_shortcode'];
 
 		if ( '' === $sp_wpsp_shortcode ) {
-			echo '<div style="text-align: center; margin-top: 0; padding: 10px" class="elementor-add-section-drag-title">Select a shortcode</div>';
+			echo '<div style="text-align: center; margin-top: 0; padding: 10px" class="elementor-add-section-drag-title">' . esc_html__( 'Select a shortcode', 'woo-product-slider' ) . '</div>';
 			return;
 		}
 

@@ -2,11 +2,11 @@
 Contributors: shapedplugin, rubel_miah, shamimmiashuhagh, khalilu
 Tags: woocommerce product slider, product grid, product carousel, product table, product gallery
 Requires at least: 5.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
 WC requires at least: 4.5
-WC tested up to: 11.2.2
-Stable tag: 2.9.2
+WC tested up to: 11.3
+Stable tag: 2.9.3
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -62,6 +62,8 @@ Product sliders help you present more products in less space while keeping your 
 
 **Import and Export Sliders or Grids:** Easily back up or transfer slider and grid settings.
 
+**Translation Ready in 6 Languages:** The plugin ships with German, Spanish, French, Italian, Japanese, and Dutch translations, so the admin settings, block editor, and frontend text appear in your site language right away.
+
 
 = Support, Feature Requests, and Bug Reporting =
 
@@ -76,7 +78,9 @@ If you need help, have a feature suggestion, or want to report a bug, please rea
 
 
 = Multilingual Ready =
-	
+
+Built-in translations: German (de_DE), Spanish (es_ES), French (fr_FR), Italian (it_IT), Japanese (ja), and Dutch (nl_NL). Compatible with popular translation plugins:
+
 * [WPML](https://wpml.org/)
 * [Polylang](https://wordpress.org/plugins/polylang/)
 * [Loco Translate](https://wordpress.org/plugins/loco-translate/)
@@ -168,6 +172,13 @@ Go to <a href="https://renoproductslider.com/pricing/?ref=1">PRO Version</a> pag
 
 
 == Changelog ==
+
+= 2.9.3 - Nov 25, 2026 =
+* New: German, Spanish, French, Italian, Japanese, and Dutch translations bundled, so the plugin works in these languages right away.
+* Improved: All admin, Help page, notice, and block editor text is now translatable.
+* Fixed: Creating sliders, saving slider settings, and using Live Preview are now limited to users with the slider management permission.
+* Updated: The language (.pot) file.
+* Tested: Compatibility confirmed with WordPress 7.2 and WooCommerce 11.3.
 
 = 2.9.2 - Nov 09, 2026 =
 * Fixed: The slider navigation, pagination, and RTL styles were not applying in older browsers, such as Safari before 17.2.

@@ -299,7 +299,7 @@ if ( ! class_exists( 'SPF_WPSP_Metabox' ) ) {
 				?>
 			<div id="spwps_live_preview">
 				<div class="postbox-header ">
-					<h2>Live Preview</h2>
+					<h2><?php esc_html_e( 'Live Preview', 'woo-product-slider' ); ?></h2>
 				</div>
 				<div class="inside">
 					<div class="spwps spwps-metabox spwps-theme-dark">
@@ -403,7 +403,7 @@ if ( ! class_exists( 'SPF_WPSP_Metabox' ) ) {
 			}
 
 			echo '</div>';
-			echo '<a class="btn btn-success" id="spwps-show-preview" data-id="' . esc_attr( $post->ID ) . '"href=""> <i class="fa fa-eye" aria-hidden="true"></i> Show Preview</a>';
+			echo '<a class="btn btn-success" id="spwps-show-preview" data-id="' . esc_attr( $post->ID ) . '"href=""> <i class="fa fa-eye" aria-hidden="true"></i> ' . esc_html__( 'Show Preview', 'woo-product-slider' ) . '</a>';
 
 			if ( ! empty( $this->args['show_restore'] ) || ! empty( $this->args['show_reset'] ) ) {
 
@@ -444,6 +444,10 @@ if ( ! class_exists( 'SPF_WPSP_Metabox' ) ) {
 
 			if ( ( defined( 'DOING_AUTOSAVE' ) && DOING_AUTOSAVE ) || ! wp_verify_nonce( $nonce, 'spwps_metabox_nonce' ) ) {
 				return $post_id;
+			}
+			// Check the user's permissions.
+			if ( ! current_user_can( apply_filters( 'sp_wps_shortcodes_ui_permission', 'manage_options' ) ) ) {
+				return;
 			}
 
 			// XSS ok.
@@ -502,6 +506,9 @@ if ( ! class_exists( 'SPF_WPSP_Metabox' ) ) {
 			if ( ! isset( $_POST['ajax_nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['ajax_nonce'] ) ), 'spwps_metabox_nonce' ) ) {
 				return;
 			}
+			if ( ! current_user_can( apply_filters( 'sp_wps_shortcodes_ui_permission', 'manage_options' ) ) ) {
+				return;
+			}
 			if ( ! is_plugin_active_for_network( 'woocommerce/woocommerce.php' ) && ! in_array( 'woocommerce/woocommerce.php', apply_filters( 'active_plugins', get_option( 'active_plugins' ) ), true ) ) {
 				$link = esc_url(
 					add_query_arg(
@@ -515,7 +522,8 @@ if ( ! class_exists( 'SPF_WPSP_Metabox' ) ) {
 						admin_url( 'plugin-install.php' )
 					)
 				);
-				echo '<div class="error"><p>You must install and activate <a class="thickbox open-plugin-details-modal" href="' . $link . '"><strong>WooCommerce</strong></a> plugin to make the <strong>Reno Product Slider</strong> work.</p></div>'; // phpcs:ignore
+				/* translators: 1: WooCommerce plugin link, 2: plugin name. */
+				echo '<div class="error"><p>' . sprintf( esc_html__( 'You must install and activate %1$s plugin to make the %2$s work.', 'woo-product-slider' ), '<a class="thickbox open-plugin-details-modal" href="' . $link . '"><strong>WooCommerce</strong></a>', '<strong>Reno Product Slider</strong>' ) . '</p></div>'; // phpcs:ignore
 				die();
 			}
 			$count   = 1;

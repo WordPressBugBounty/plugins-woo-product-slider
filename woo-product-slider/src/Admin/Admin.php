@@ -92,6 +92,10 @@ class Admin {
 				'menu_position'   => 25,
 				'query_var'       => false,
 				'capability_type' => 'post',
+				'capabilities'    => array(
+					'create_posts' => $capability,
+				),
+				'map_meta_cap'    => true,
 				'supports'        => array(
 					'title',
 				),

@@ -1,31 +1,58 @@
-#, fuzzy
+# Copyright (C) 2026 ShapedPlugin LLC
+# This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Reno Product Slider v2.9.0\n"
-"POT-Creation-Date: 2026-09-15 18:56+0600\n"
-"PO-Revision-Date: 2024-07-24 16:05+0600\n"
-"Last-Translator: \n"
-"Language-Team: support@shapedplugin.com\n"
-"Language: en\n"
+"Project-Id-Version: Reno Product Slider (formerly Product Slider for WooCommerce) 2.9.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woo-product-slider\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.5\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-KeywordsList: __;_e;_x;_ex;_n;_nx;_n_noop;esc_html__;esc_attr__;"
-"esc_attr_e;esc_html_e;esc_attr_x;esc_html_x;number_format_i18n;date_i18n\n"
-"X-Poedit-SearchPath-0: .\n"
+"POT-Creation-Date: 2026-11-16T09:07:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: woo-product-slider\n"
 
-#: src/Admin/Admin.php:65 src/Admin/Admin.php:68
+#. Plugin Name of the plugin
+#: main.php
+msgid "Reno Product Slider (formerly Product Slider for WooCommerce)"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: main.php
+msgid "https://renoproductslider.com/?ref=1"
+msgstr ""
+
+#. Description of the plugin
+#: main.php
+msgid "Slide your WooCommerce Products in a tidy and professional slider or carousel with an easy-to-use and intuitive Shortcode Generator."
+msgstr ""
+
+#. Author of the plugin
+#: main.php
+msgid "ShapedPlugin LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: main.php
+msgid "https://shapedplugin.com/"
+msgstr ""
+
+#: src/Admin/Admin.php:65
+#: src/Admin/Admin.php:68
 msgid "Manage Sliders"
 msgstr ""
 
-#: src/Admin/Admin.php:66 src/Admin/Admin.php:67 src/Admin/Admin.php:73
+#: src/Admin/Admin.php:66
+#: src/Admin/Admin.php:67
+#: src/Admin/Admin.php:73
 #: src/Admin/HelpPage/Help_Page.php:111
 msgid "Product Slider"
 msgstr ""
 
-#: src/Admin/Admin.php:69 src/Includes/WooProductSlider.php:145
+#: src/Admin/Admin.php:69
+#: src/Includes/WooProductSlider.php:157
 msgid "Add New"
 msgstr ""
 
@@ -57,12 +84,15 @@ msgstr ""
 msgid "Parent Product Slider"
 msgstr ""
 
-#: src/Admin/Admin.php:87 src/Admin/ElementorAddons/Shortcode_Widget.php:48
+#: src/Admin/Admin.php:87
+#: src/Admin/ElementorAddons/Shortcode_Widget.php:48
+#: src/Admin/HelpPage/Help_Page.php:445
+#: src/Admin/HelpPage/Help_Page.php:948
+#: src/Admin/Notices/Rebrand_Notice.php:186
+#: src/Admin/GutenbergBlock/build/index.js:1
 #: src/Admin/GutenbergBlock/src/index.js:30
 #: src/Admin/GutenbergBlock/src/index.js:153
 #: src/Admin/GutenbergBlock/src/index.js:183
-#: src/Admin/HelpPage/Help_Page.php:445 src/Admin/HelpPage/Help_Page.php:948
-#: src/Admin/Notices/Rebrand_Notice.php:186
 msgid "Reno Product Slider"
 msgstr ""
 
@@ -74,39 +104,20 @@ msgstr ""
 msgid "Reno Product Slider Shortcode(s)"
 msgstr ""
 
+#: src/Admin/ElementorAddons/Shortcode_Widget.php:137
 #: src/Admin/GutenbergBlock/build/index.js:1
-msgid "img"
-msgstr ""
-
-#: src/Admin/GutenbergBlock/build/index.js:1
-msgid "div"
-msgstr ""
-
-#: src/Admin/GutenbergBlock/build/index.js:1
-msgid "a"
-msgstr ""
-
-#: src/Admin/GutenbergBlock/src/index.js:32
-msgid "Use Reno Product Slider to insert a shortcode in your page."
-msgstr ""
-
-#: src/Admin/GutenbergBlock/src/index.js:156
-msgid "No shortcode found. "
-msgstr ""
-
-#: src/Admin/GutenbergBlock/src/index.js:158
-msgid "Create a shortcode now!"
-msgstr ""
-
+#: src/Admin/GutenbergBlock/src/index.js:170
 #: src/Admin/GutenbergBlock/src/index.js:185
+#: src/Admin/GutenbergBlock/src/index.js:199
 msgid "Select a shortcode"
 msgstr ""
 
-#: src/Admin/GutenbergBlock/src/shortcode/dynamicShortcode.js:13
-msgid "-- Select a shortcode --"
+#: src/Admin/GutenbergBlock/Gutenberg_Init.php:182
+msgid "Edit View"
 msgstr ""
 
-#: src/Admin/HelpPage/Help_Page.php:112 src/Admin/HelpPage/Help_Page.php:455
+#: src/Admin/HelpPage/Help_Page.php:112
+#: src/Admin/HelpPage/Help_Page.php:455
 msgid "Lite vs Pro"
 msgstr ""
 
@@ -114,19 +125,27 @@ msgstr ""
 msgid "Reno Product Slider Help"
 msgstr ""
 
-#: src/Admin/HelpPage/Help_Page.php:119 src/Admin/HelpPage/Help_Page.php:453
+#: src/Admin/HelpPage/Help_Page.php:119
+#: src/Admin/HelpPage/Help_Page.php:453
 msgid "Get Started"
 msgstr ""
 
-#: src/Admin/HelpPage/Help_Page.php:269 src/Includes/WooProductSlider.php:402
-#: src/Includes/WooProductSlider.php:403 src/Includes/WooProductSlider.php:454
-#: src/Includes/WooProductSlider.php:455 src/Includes/WooProductSlider.php:508
-#: src/Includes/WooProductSlider.php:509
+#: src/Admin/HelpPage/Help_Page.php:269
+#: src/Includes/WooProductSlider.php:425
+#: src/Includes/WooProductSlider.php:426
+#: src/Includes/WooProductSlider.php:477
+#: src/Includes/WooProductSlider.php:478
+#: src/Includes/WooProductSlider.php:531
+#: src/Includes/WooProductSlider.php:532
 msgid "Activate"
 msgstr ""
 
-#: src/Admin/HelpPage/Help_Page.php:276 src/Includes/WooProductSlider.php:396
-#: src/Includes/WooProductSlider.php:448 src/Includes/WooProductSlider.php:502
+#: src/Admin/HelpPage/Help_Page.php:276
+#: src/Admin/views/models/configs/metabox.config.php:25
+#: src/Admin/views/models/configs/metabox.config.php:38
+#: src/Includes/WooProductSlider.php:419
+#: src/Includes/WooProductSlider.php:471
+#: src/Includes/WooProductSlider.php:525
 msgid "Install Now"
 msgstr ""
 
@@ -138,16 +157,20 @@ msgstr ""
 msgid "Version:"
 msgstr ""
 
+#. translators: %s: number of active installations.
 #: src/Admin/HelpPage/Help_Page.php:323
-msgid "+ Active Installations"
+#, php-format
+msgid "%s+ Active Installations"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:331
 msgid "Last Updated:"
 msgstr ""
 
+#. translators: %s: human-readable time difference.
 #: src/Admin/HelpPage/Help_Page.php:332
-msgid "ago"
+#, php-format
+msgid "%s ago"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:451
@@ -163,6 +186,7 @@ msgid "About Us"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:463
+#: src/Admin/views/models/fields/heading/heading.php:42
 msgid "Get Help"
 msgstr ""
 
@@ -171,9 +195,7 @@ msgid "Welcome Reno Product Slider!"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:476
-msgid ""
-"Thank you for installing Product Slider! This video will help you get "
-"started with the plugin. Enjoy!"
+msgid "Thank you for installing Product Slider! This video will help you get started with the plugin. Enjoy!"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:481
@@ -182,7 +204,7 @@ msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:483
 #: src/Admin/views/models/configs/metabox.config.php:763
-#: src/Includes/WooProductSlider.php:167
+#: src/Includes/WooProductSlider.php:179
 msgid "Live Demo"
 msgstr ""
 
@@ -195,13 +217,12 @@ msgid "Play the Reno Product Slider getting started video"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:497
+#: src/Admin/views/models/fields/heading/heading.php:42
 msgid "Documentation"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:498
-msgid ""
-"Explore clear, well-organized documentation to understand features, "
-"settings, and get the most out of the plugin."
+msgid "Explore clear, well-organized documentation to understand features, settings, and get the most out of the plugin."
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:499
@@ -213,9 +234,7 @@ msgid "Technical Support"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:505
-msgid ""
-"Need assistance? Reach out to our expert support team for fast, reliable "
-"help with any issues or questions."
+msgid "Need assistance? Reach out to our expert support team for fast, reliable help with any issues or questions."
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:506
@@ -227,13 +246,314 @@ msgid "Show Your Love"
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:512
-msgid ""
-"Join the official ShapedPlugin community to connect with other users, share "
-"ideas, and stay updated with the latest news."
+msgid "Join the official ShapedPlugin community to connect with other users, share ideas, and stay updated with the latest news."
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:513
 msgid "Rate Us"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:525
+msgid "Lite vs Pro Comparison"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:526
+#: src/Admin/HelpPage/Help_Page.php:723
+msgid "Upgrade to Pro Now!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:532
+msgid "FEATURES"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:533
+msgid "Lite"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:534
+msgid "PRO"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:537
+msgid "All Free Version Features"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:542
+msgid "Beautiful Layout Presets (Slider, Ticker, Multi-row, Grid, Live Filter, Masonry, List, and Table)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:547
+msgid "Pre-designed Professional Templates"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:552
+msgid "Frontend Live Filter By Product types (New Arrivals, Featured, Best Selling, Top Rated, and On Sale)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:552
+#: src/Admin/HelpPage/Help_Page.php:557
+#: src/Admin/HelpPage/Help_Page.php:562
+#: src/Admin/HelpPage/Help_Page.php:577
+#: src/Admin/HelpPage/Help_Page.php:597
+msgid "New"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:552
+#: src/Admin/HelpPage/Help_Page.php:557
+#: src/Admin/HelpPage/Help_Page.php:562
+#: src/Admin/HelpPage/Help_Page.php:677
+#: src/Admin/HelpPage/Help_Page.php:682
+msgid "Hot"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:557
+msgid "Frontend Live Filter By Product Taxonomies (Categories, Tags, and Brands)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:562
+msgid "Create Product Custom Card/Template"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:567
+msgid "Advanced Product Filtering Types (Category, Tag, Brands, Multiple Taxonomies, Best Selling, Related, Top Rated, Upsells, Cross-sells, etc.)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:572
+msgid "Show Products from a Specific Data Type (Simple, Group, External/Affiliate, and Variable)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:577
+#: src/Admin/views/models/configs/metabox.config.php:428
+#: src/Admin/views/models/configs/metabox.config.php:431
+msgid "Show Variation as Individual Product"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:582
+msgid "Show On Sale, Free, and Hidden Products, Hide Out of Stock Products"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:587
+msgid "Hide Product without Thumbnail from the Product Sliders"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:592
+msgid "Order Product by Price and Drag and Drop"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:597
+msgid "Product Content Position (Bottom, Top, Right, Left, Overlay)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:602
+msgid "Product Item Border, Radius, BoxShadow, Background, Inner Padding, etc."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:607
+msgid "Configure Overlay Content Position, Visibility, Color Type, etc."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:612
+msgid "Ajax Product Search and Equalize Product Height"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:617
+msgid "Multiple Ajax Paginations (Number, Load More, Infinite) and Show Per Page /Click"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:622
+msgid "Product Name Length Limit Type (Word, Character, Line)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:627
+msgid "Show/Hide Product Description (Full, Short, Limit, Read More, etc.)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:632
+msgid "Show Hide Product Category, Review Count, Quantities, Wishlist, and Compare"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:637
+msgid "Show Product Price, Rating, Add To Cart, Brands, Quick View"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:642
+msgid "Strip All HTML Tags from the Description Content"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:647
+msgid "Product Image Custom Dimensions and Retina Ready Supported"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:652
+msgid "Enable Product Image Flipping and Lazy Load"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:657
+msgid "Powerful Lightbox Options for Product Image"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:662
+msgid "Zoom In, Zoom Out, and Grayscale Modes for Product Images"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:667
+msgid "Vertical Carousel Orientation, Fade effect, Slide to Scroll, Multi-row Carousel"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:672
+msgid "Powerful Carousel Settings (AutoPlay, AutoPlay Delay, Direction, Navigation, Pagination, etc.)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:677
+msgid "Upsells and Crosssells Products Slider to Boost sales"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:682
+msgid "Create Engaging Related Product Slider"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:687
+msgid "Replace the Shop/Product, Category, Tag, and Search Pages default layout with the Customized Product Sliders/Grids/Tables"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:692
+msgid "Template Modification from the Theme Directory"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:697
+msgid "Export or Import Product Sliders/Grids/Tables"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:702
+msgid "Stylize your Product Slider/Grid Typography with 1500+ Google Fonts"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:707
+msgid "All Premium Features, Security Enhancements, and Compatibility"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:712
+msgid "Priority Top-notch Support"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:719
+msgid "Upgrade To PRO & Enjoy Advanced Features!"
+msgstr ""
+
+#. translators: %s: number of users.
+#: src/Admin/HelpPage/Help_Page.php:720
+#, php-format
+msgid "Already, %s people are using Reno Product Slider on their websites to create beautiful showcase, why won’t you!"
+msgstr ""
+
+#. translators: %s: "Refund Policy" link.
+#: src/Admin/HelpPage/Help_Page.php:724
+#, php-format
+msgid "14-Day No-Questions-Asked %s"
+msgstr ""
+
+#. translators: %s: "Refund Policy" link.
+#: src/Admin/HelpPage/Help_Page.php:724
+msgid "Refund Policy"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:726
+msgid "See All Features"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:727
+msgid "Pro Live Demo"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:733
+msgid "NO NEED TO TAKE OUR WORD FOR IT"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:734
+msgid "Our Users Love Reno Product Slider Pro!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:793
+msgid "Enhance your Website with our Free Robust Plugins"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:809
+msgid "The Best WooCommerce Product Slider plugin by ShapedPlugin Team"
+msgstr ""
+
+#. translators: %s: company name.
+#: src/Admin/HelpPage/Help_Page.php:810
+#, php-format
+msgid "At %s, we are committed to helping WooCommerce store owners increase their sales with the help of various easy sales booster plugins. However, we understand the importance of highlighting specific products in strategic positions of the shop to make it easier for customers to find them."
+msgstr ""
+
+#. translators: %s: company name.
+#: src/Admin/HelpPage/Help_Page.php:811
+msgid "Our plugin provides a simple and convenient solution to display unlimited, visually captivating product sliders, grids, masonry, and tables for WooCommerce shops. We're confident you'll find it a game-changer!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:813
+msgid "Explore Reno Product Slider"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:814
+msgid "More About Us"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:819
+msgid "Team ShapedPlugin LLC at WordCamp Sylhet"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:842
+msgid "Upgrade your Website with our High-quality Plugins!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:848
+msgid "The most powerful and user-friendly multi-purpose carousel, slider, & gallery plugin for WordPress."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:854
+msgid "Simply collect, manage, and display Testimonials on your website and boost conversions."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:860
+msgid "Filter and display posts (any post types), pages, taxonomy, custom taxonomy, and custom field, in beautiful layouts."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:866
+msgid "Product gallery slider and additional variation images gallery for WooCommerce and boost your sales."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:872
+msgid "Display your team members smartly who are at the heart of your company or organization!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:878
+msgid "Showcase a group of logo images with Title, Description, Tooltips, Links, and Popup as a grid or in a carousel."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:884
+msgid "Minimize customer support by offering comprehensive FAQs and increasing conversions."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:890
+msgid "Display by filtering the list of categories aesthetically and boosting sales."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:896
+msgid "Display tabbed content smartly & quickly on your WordPress site without coding skills."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:902
+msgid "Quickly view product information with smooth animation via AJAX in a nice Modal without opening the product page."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:908
+msgid "Smart Brands for WooCommerce Pro helps you display product brands in an attractive way on your online store."
+msgstr ""
+
+#: src/Admin/HelpPage/Help_Page.php:914
+msgid "Appealing color, image, and button variation swatches on your WooCommerce Shop and Product pages in minutes to increase sales."
 msgstr ""
 
 #: src/Admin/HelpPage/Help_Page.php:927
@@ -272,7 +592,9 @@ msgstr ""
 msgid "YouTube"
 msgstr ""
 
+#. translators: %s: plugin name.
 #: src/Admin/HelpPage/Help_Page.php:947
+#: src/Admin/Notices/Dashboard_Notice.php:90
 #, php-format
 msgid "Enjoying %s?"
 msgstr ""
@@ -285,6 +607,31 @@ msgstr ""
 msgid "Rate Reno Product Slider five stars on WordPress.org"
 msgstr ""
 
+#. translators: 1: plugin name, 2: WordPress.org reviews link.
+#: src/Admin/Notices/Dashboard_Notice.php:91
+#, php-format
+msgid "We hope you had a wonderful experience using %1$s. Please take a moment to leave a review on %2$s. Your positive review will help us improve. Thanks! 😊"
+msgstr ""
+
+#: src/Admin/Notices/Dashboard_Notice.php:94
+msgid "Ok, you deserve ★★★★★"
+msgstr ""
+
+#: src/Admin/Notices/Dashboard_Notice.php:95
+msgid "Nope, maybe later"
+msgstr ""
+
+#: src/Admin/Notices/Dashboard_Notice.php:97
+msgid "Never show again"
+msgstr ""
+
+#. translators: %s: WordPress.org reviews URL.
+#: src/Admin/Notices/Dashboard_Notice.php:193
+#, php-format
+msgid "Enjoying <strong>Reno Product Slider?</strong> Please rate us <span class=\"spwps-footer-text-star\">★★★★★</span> <a href=\"%s\" target=\"_blank\">WordPress.org</a>. Your positive feedback will help us grow more. Thank you! 😊"
+msgstr ""
+
+#. translators: 1: old plugin name, 2: new plugin name.
 #: src/Admin/Notices/Rebrand_Notice.php:184
 #, php-format
 msgid "%1$s is now %2$s — Everything else remains the same."
@@ -299,14 +646,10 @@ msgid "Dismiss this notice"
 msgstr ""
 
 #: src/Admin/Notices/Rebrand_Notice.php:213
-#: src/Includes/WooProductSlider.php:542 src/Includes/WooProductSlider.php:559
-#: src/Includes/WooProductSlider.php:576
+#: src/Includes/WooProductSlider.php:565
+#: src/Includes/WooProductSlider.php:582
+#: src/Includes/WooProductSlider.php:599
 msgid "Authorization failed!"
-msgstr ""
-
-#: src/Admin/Notices/ShapedPlugin_Offer_Banner.php:156
-#: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:546
-msgid "You do not have permission to perform this action."
 msgstr ""
 
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:248
@@ -350,9 +693,7 @@ msgid "Show Multiple Images Per Variation"
 msgstr ""
 
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:377
-msgid ""
-"Add images, video, zoom & lightbox to your product variation — and boost "
-"sales."
+msgid "Add images, video, zoom & lightbox to your product variation — and boost sales."
 msgstr ""
 
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:396
@@ -363,15 +704,14 @@ msgstr ""
 msgid "Reno Product Gallery is already installed."
 msgstr ""
 
+#. translators: %s: error message from WordPress.org.
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:440
 #, php-format
 msgid "Could not fetch Reno Product Gallery from WordPress.org: %s"
 msgstr ""
 
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:474
-msgid ""
-"Installation failed. Unable to access the filesystem — please install Reno "
-"Product Gallery manually."
+msgid "Installation failed. Unable to access the filesystem — please install Reno Product Gallery manually."
 msgstr ""
 
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:479
@@ -386,6 +726,7 @@ msgstr ""
 msgid "Reno Product Gallery is already active."
 msgstr ""
 
+#. translators: %s: activation error message.
 #: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:518
 #, php-format
 msgid "Activation failed: %s"
@@ -399,10 +740,113 @@ msgstr ""
 msgid "Security check failed. Please reload the page and try again."
 msgstr ""
 
+#: src/Admin/VariationGalleryOnboarding/includes/class-variation-gallery-onboarding.php:546
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: src/Admin/views/models/classes/metabox.class.php:302
+msgid "Live Preview"
+msgstr ""
+
+#: src/Admin/views/models/classes/metabox.class.php:396
+#: src/Admin/views/models/classes/options.class.php:854
+#: src/Admin/views/models/fields/button_set/button_set.php:87
+#: src/Admin/views/models/fields/checkbox/checkbox.php:105
+#: src/Admin/views/models/fields/radio/radio.php:103
+#: src/Admin/views/models/fields/select/select.php:148
+#: src/Admin/views/models/functions/actions.php:51
+msgid "No data available."
+msgstr ""
+
+#: src/Admin/views/models/classes/metabox.class.php:406
+msgid "Show Preview"
+msgstr ""
+
+#: src/Admin/views/models/classes/metabox.class.php:413
+#: src/Admin/views/models/classes/options.class.php:771
+#: src/Admin/views/models/classes/options.class.php:879
+msgid "Reset"
+msgstr ""
+
+#: src/Admin/views/models/classes/metabox.class.php:414
+msgid "update post"
+msgstr ""
+
+#: src/Admin/views/models/classes/metabox.class.php:414
+msgid "Cancel"
+msgstr ""
+
+#. translators: 1: WooCommerce plugin link, 2: plugin name.
+#: src/Admin/views/models/classes/metabox.class.php:522
+#: src/Frontend/Frontend.php:227
+#: src/Includes/WooProductSlider.php:391
+#, php-format
+msgid "You must install and activate %1$s plugin to make the %2$s work."
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:327
+msgid "Error while saving the changes."
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:487
+#: src/Admin/views/models/classes/options.class.php:499
+msgid "Default settings restored."
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:556
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:764
+msgid "show all settings"
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:766
+msgid "Search..."
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:769
+msgid "Save Settings"
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:769
+#: src/Admin/views/models/classes/options.class.php:877
+msgid "Saving..."
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:770
+#: src/Admin/views/models/classes/options.class.php:878
+msgid "Reset tab"
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:770
+#: src/Admin/views/models/classes/options.class.php:878
+msgid "Are you sure to reset all the settings of this tab?"
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:771
+#: src/Admin/views/models/classes/options.class.php:879
+msgid "Reset All"
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:771
+#: src/Admin/views/models/classes/options.class.php:879
+msgid "Are you sure you want to reset all settings to default values?"
+msgstr ""
+
+#: src/Admin/views/models/classes/options.class.php:877
+msgid "Save"
+msgstr ""
+
+#: src/Admin/views/models/classes/SPF_WPSP.php:205
+msgid "Activate Now"
+msgstr ""
+
 #: src/Admin/views/models/classes/SPF_WPSP.php:547
 msgid "Are you sure?"
 msgstr ""
 
+#. translators: %s: minimum number of characters required
 #: src/Admin/views/models/classes/SPF_WPSP.php:549
 #, php-format
 msgid "Please enter %s or more characters"
@@ -416,91 +860,33 @@ msgstr ""
 msgid "No results found."
 msgstr ""
 
-#: src/Admin/views/models/classes/SPF_WPSP.php:622
+#: src/Admin/views/models/classes/SPF_WPSP.php:552
+msgid "Error: something is wrong!"
+msgstr ""
+
+#: src/Admin/views/models/classes/SPF_WPSP.php:553
+msgid "No carousel selected."
+msgstr ""
+
+#: src/Admin/views/models/classes/SPF_WPSP.php:554
+msgid "Exported successfully!"
+msgstr ""
+
+#: src/Admin/views/models/classes/SPF_WPSP.php:555
+msgid "Imported successfully!"
+msgstr ""
+
+#: src/Admin/views/models/classes/SPF_WPSP.php:556
+msgid "No exported json file chosen."
+msgstr ""
+
+#: src/Admin/views/models/classes/SPF_WPSP.php:632
 msgid "Oops! Not allowed."
 msgstr ""
 
-#: src/Admin/views/models/classes/SPF_WPSP.php:696
-#: src/Admin/views/models/classes/SPF_WPSP.php:699
+#: src/Admin/views/models/classes/SPF_WPSP.php:706
+#: src/Admin/views/models/classes/SPF_WPSP.php:709
 msgid "Field not found!"
-msgstr ""
-
-#: src/Admin/views/models/classes/metabox.class.php:396
-#: src/Admin/views/models/classes/options.class.php:847
-#: src/Admin/views/models/fields/button_set/button_set.php:87
-#: src/Admin/views/models/fields/checkbox/checkbox.php:105
-#: src/Admin/views/models/fields/radio/radio.php:103
-#: src/Admin/views/models/fields/select/select.php:148
-#: src/Admin/views/models/functions/actions.php:51
-msgid "No data available."
-msgstr ""
-
-#: src/Admin/views/models/classes/metabox.class.php:413
-#: src/Admin/views/models/classes/options.class.php:764
-#: src/Admin/views/models/classes/options.class.php:872
-msgid "Reset"
-msgstr ""
-
-#: src/Admin/views/models/classes/metabox.class.php:414
-msgid "update post"
-msgstr ""
-
-#: src/Admin/views/models/classes/metabox.class.php:414
-msgid "Cancel"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:327
-msgid "Error while saving the changes."
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:487
-#: src/Admin/views/models/classes/options.class.php:499
-msgid "Default settings restored."
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:549
-msgid "Settings saved."
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:757
-msgid "show all settings"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:759
-msgid "Search..."
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:762
-msgid "Save Settings"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:762
-#: src/Admin/views/models/classes/options.class.php:870
-msgid "Saving..."
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:763
-#: src/Admin/views/models/classes/options.class.php:871
-msgid "Reset tab"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:763
-#: src/Admin/views/models/classes/options.class.php:871
-msgid "Are you sure to reset all the settings of this tab?"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:764
-#: src/Admin/views/models/classes/options.class.php:872
-msgid "Reset All"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:764
-#: src/Admin/views/models/classes/options.class.php:872
-msgid "Are you sure you want to reset all settings to default values?"
-msgstr ""
-
-#: src/Admin/views/models/classes/options.class.php:870
-msgid "Save"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:56
@@ -516,7 +902,7 @@ msgid "Unlock Pro Feature"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:122
-#: src/Includes/WooProductSlider.php:193
+#: src/Includes/WooProductSlider.php:205
 msgid "Layout"
 msgstr ""
 
@@ -524,15 +910,61 @@ msgstr ""
 msgid "Layout Preset"
 msgstr ""
 
+#: src/Admin/views/models/configs/metabox.config.php:150
+#: src/Includes/WooProductSlider.php:236
+msgid "Slider"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:155
+#: src/Admin/views/models/configs/metabox.config.php:215
+#: src/Includes/WooProductSlider.php:237
+msgid "Grid"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:160
+#: src/Includes/WooProductSlider.php:238
+msgid "Ticker"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:166
+msgid "Multi-row Carousel"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:172
+msgid "Live Filter"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:178
+#: src/Includes/WooProductSlider.php:239
+msgid "Masonry"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:184
+#: src/Includes/WooProductSlider.php:240
+msgid "List"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:190
+#: src/Includes/WooProductSlider.php:241
+msgid "Table"
+msgstr ""
+
 #: src/Admin/views/models/configs/metabox.config.php:201
 msgid "Live Filter Style"
 msgstr ""
 
+#: src/Admin/views/models/configs/metabox.config.php:205
+msgid "Carousel"
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:210
+msgid "Multi-row"
+msgstr ""
+
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:226
 #, php-format
-msgid ""
-"To create eye-catching product layouts that engage your shop visitors and "
-"increase sales, %1$sUpgrade To Pro!%2$s"
+msgid "To create eye-catching product layouts that engage your shop visitors and increase sales, %1$sUpgrade To Pro!%2$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:238
@@ -717,20 +1149,12 @@ msgstr ""
 msgid "Variable Product"
 msgstr ""
 
-#: src/Admin/views/models/configs/metabox.config.php:428
-#: src/Admin/views/models/configs/metabox.config.php:431
-msgid "Show Variation as Individual Product"
-msgstr ""
-
 #: src/Admin/views/models/configs/metabox.config.php:430
 msgid "Select to show variation as individual product."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:431
-msgid ""
-"Here, \"Show\" option will present variations as individual products with "
-"their parent products and \"Hide Parent\" option will present variations as "
-"individual products without their parent products."
+msgid "Here, \"Show\" option will present variations as individual products with their parent products and \"Hide Parent\" option will present variations as individual products without their parent products."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:434
@@ -817,7 +1241,7 @@ msgid "ID"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:492
-#: src/Includes/WooProductSlider.php:196
+#: src/Includes/WooProductSlider.php:208
 msgid "Date"
 msgstr ""
 
@@ -866,11 +1290,10 @@ msgstr ""
 msgid "Set the total number of products to display."
 msgstr ""
 
+#. translators: %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:545
 #, php-format
-msgid ""
-"Want to increase your store sales by %1$sHighlighting and Filtering%2$s "
-"specific product types? %3$sUpgrade To Pro!%4$s"
+msgid "Want to increase your store sales by %1$sHighlighting and Filtering%2$s specific product types? %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:557
@@ -992,11 +1415,10 @@ msgstr ""
 msgid "Show/Hide product brands."
 msgstr ""
 
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:640
 #, php-format
-msgid ""
-"To Enable Product Brands feature, you must Install and Activate the "
-"%1$sSmart Brands for WooCommerce%2$s plugin."
+msgid "To Enable Product Brands feature, you must Install and Activate the %1$sSmart Brands for WooCommerce%2$s plugin."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:646
@@ -1007,11 +1429,10 @@ msgstr ""
 msgid "Show/Hide quick view button."
 msgstr ""
 
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:657
 #, php-format
-msgid ""
-"To Enable Quick view feature, you must Install and Activate the %1$sReno "
-"Quick View%2$s plugin."
+msgid "To Enable Quick view feature, you must Install and Activate the %1$sReno Quick View%2$s plugin."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:663
@@ -1022,11 +1443,10 @@ msgstr ""
 msgid "Products showcase will be hidden until page load completed."
 msgstr ""
 
+#. translators: %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:673
 #, php-format
-msgid ""
-"To display %1$sAjax Product Search, Category, Description, Badges,%2$s and "
-"more to increase sales, %3$sUpgrade To Pro!%4$s"
+msgid "To display %1$sAjax Product Search, Category, Description, Badges,%2$s and more to increase sales, %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:678
@@ -1053,17 +1473,16 @@ msgstr ""
 msgid "Template Style"
 msgstr ""
 
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:705
 #, php-format
-msgid ""
-"Select which template style you want to display. See %1$stemplates%2$s at a "
-"glance!"
+msgid "Select which template style you want to display. See %1$stemplates%2$s at a glance!"
 msgstr ""
 
+#. translators: %1$s: bold  tag start %2$s: bold  tag end %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:707
 #, php-format
-msgid ""
-"To unlock %1$s28+ Pre-made beautiful templates%2$s, %3$sUpgrade To Pro!%4$s"
+msgid "To unlock %1$s28+ Pre-made beautiful templates%2$s, %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:710
@@ -1100,11 +1519,13 @@ msgid "Top"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:747
+#: src/Admin/views/models/configs/metabox.config.php:1196
 #: src/Admin/views/models/fields/typography/typography.php:204
 msgid "Right"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:752
+#: src/Admin/views/models/configs/metabox.config.php:1190
 #: src/Admin/views/models/fields/typography/typography.php:202
 msgid "Left"
 msgstr ""
@@ -1113,17 +1534,14 @@ msgstr ""
 msgid "Overlay"
 msgstr ""
 
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:762
 #, php-format
-msgid ""
-"To unlock amazing product styles and advanced customizations, %1$sUpgrade To "
-"Pro!%2$s"
+msgid "To unlock amazing product styles and advanced customizations, %1$sUpgrade To Pro!%2$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:763
-msgid ""
-"This feature allows you to select the placement of the product content "
-"position."
+msgid "This feature allows you to select the placement of the product content position."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:770
@@ -1266,11 +1684,10 @@ msgstr ""
 msgid "Product Badge"
 msgstr ""
 
+#. translators:%1$s: strong tag start %2$s: strong tag end %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:980
 #, php-format
-msgid ""
-"To display attention-grabbing %1$sProduct Badges%2$s and increase your "
-"sales, %3$sUpgrade To Pro!%4$s"
+msgid "To display attention-grabbing %1$sProduct Badges%2$s and increase your sales, %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:991
@@ -1390,11 +1807,10 @@ msgstr ""
 msgid "Choose a pagination type."
 msgstr ""
 
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:1141
 #, php-format
-msgid ""
-"To unlock Ajax Number, Load More & Load More on Scroll, %1$sUpgrade To Pro!"
-"%2$s"
+msgid "To unlock Ajax Number, Load More & Load More on Scroll, %1$sUpgrade To Pro!%2$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1143
@@ -1452,6 +1868,11 @@ msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1187
 msgid "Select pagination alignment."
+msgstr ""
+
+#: src/Admin/views/models/configs/metabox.config.php:1193
+#: src/Admin/views/models/fields/typography/typography.php:203
+msgid "Center"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1207
@@ -1543,9 +1964,7 @@ msgid "Image Flip"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1346
-msgid ""
-"Enable/Disable product image flipping. Flipping image will be the first "
-"image of product gallery."
+msgid "Enable/Disable product image flipping. Flipping image will be the first image of product gallery."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1362
@@ -1584,11 +2003,10 @@ msgstr ""
 msgid "Check to grayscale product image on hover."
 msgstr ""
 
+#. translators: %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:1417
 #, php-format
-msgid ""
-"Want to fine-tune control over %1$sProduct Image Dimensions, Retina, "
-"Flipping, Lightbox, Grayscale,%2$s and more?  %3$sUpgrade To Pro!%4$s"
+msgid "Want to fine-tune control over %1$sProduct Image Dimensions, Retina, Flipping, Lightbox, Grayscale,%2$s and more?  %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1430
@@ -1638,9 +2056,7 @@ msgid "ms"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1480
-msgid ""
-"Set autoplay delay or interval time. The amount of time to delay between "
-"automatically cycling a product item. e.g. 1000 milliseconds(ms) = 1 second."
+msgid "Set autoplay delay or interval time. The amount of time to delay between automatically cycling a product item. e.g. 1000 milliseconds(ms) = 1 second."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1492
@@ -1715,11 +2131,10 @@ msgstr ""
 msgid "Enable/Disable fade effect for the carousel."
 msgstr ""
 
+#. translators: %3$s: tag link start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:1578
 #, php-format
-msgid ""
-"To unlock product %1$sVertical Slider, Slide to Scroll, Fade Slide, Ticker, "
-"Multi-row Carousel,%2$s and more, %3$sUpgrade To Pro!%4$s"
+msgid "To unlock product %1$sVertical Slider, Slide to Scroll, Fade Slide, Ticker, Multi-row Carousel,%2$s and more, %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1583
@@ -1805,11 +2220,10 @@ msgstr ""
 msgid "Set color for the slider navigation."
 msgstr ""
 
+#. translators: %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:1754
 #, php-format
-msgid ""
-"Want even more fine-tuned control over the product %1$sSlider Navigation%2$s "
-"display? %3$sUpgrade To Pro!%4$s"
+msgid "Want even more fine-tuned control over the product %1$sSlider Navigation%2$s display? %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1794
@@ -1844,11 +2258,10 @@ msgstr ""
 msgid "Active Color"
 msgstr ""
 
+#. translators: %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:1848
 #, php-format
-msgid ""
-"Want even more fine-tuned control over the product %1$sSlider Pagination%2$s "
-"display? %3$sUpgrade To Pro!%4$s"
+msgid "Want even more fine-tuned control over the product %1$sSlider Pagination%2$s display? %3$sUpgrade To Pro!%4$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1853
@@ -1899,12 +2312,10 @@ msgstr ""
 msgid "Typography"
 msgstr ""
 
+#. translators: %1$s: bold tag start %2$s: bold tag end %3$s: link tag start %4$s: link tag end
 #: src/Admin/views/models/configs/metabox.config.php:1946
 #, php-format
-msgid ""
-"Want to customize everything %1$s(Colors and Typography)%2$s easily? "
-"%3$sUpgrade To Pro!%4$s Note: The Slider Section Title, Product Name, "
-"Product Price Font size and color fields work in lite version."
+msgid "Want to customize everything %1$s(Colors and Typography)%2$s easily? %3$sUpgrade To Pro!%4$s Note: The Slider Section Title, Product Name, Product Price Font size and color fields work in lite version."
 msgstr ""
 
 #: src/Admin/views/models/configs/metabox.config.php:1951
@@ -1985,12 +2396,10 @@ msgstr ""
 msgid "Replace Layout"
 msgstr ""
 
+#. translators: %1$s: link tag start %2$s: link tag end
 #: src/Admin/views/models/configs/replace-layout.config.php:59
 #, php-format
-msgid ""
-"Want to Redesign or Replace the existing WooCommerce Shop/Archive, Category, "
-"Tag, and Search Pages layout with an attractive Reno Product Slider Layout? "
-"%1$sUpgrade To Pro!%2$s"
+msgid "Want to Redesign or Replace the existing WooCommerce Shop/Archive, Category, Tag, and Search Pages layout with an attractive Reno Product Slider Layout? %1$sUpgrade To Pro!%2$s"
 msgstr ""
 
 #: src/Admin/views/models/configs/replace-layout.config.php:64
@@ -2193,6 +2602,26 @@ msgstr ""
 msgid "height"
 msgstr ""
 
+#: src/Admin/views/models/fields/heading/heading.php:42
+msgid "Check out our documentation and more information about what you can do with the Reno Product Slider."
+msgstr ""
+
+#: src/Admin/views/models/fields/heading/heading.php:42
+msgid "Browse Docs"
+msgstr ""
+
+#: src/Admin/views/models/fields/heading/heading.php:42
+msgid "Need Help or Missing a Feature?"
+msgstr ""
+
+#: src/Admin/views/models/fields/heading/heading.php:42
+msgid "Feel free to get help from our friendly support team or request a new feature if needed. We appreciate your suggestions to make the plugin better."
+msgstr ""
+
+#: src/Admin/views/models/fields/heading/heading.php:42
+msgid "Request a Feature"
+msgstr ""
+
 #: src/Admin/views/models/fields/image_sizes/image_sizes.php:83
 msgid "Original uploaded image"
 msgstr ""
@@ -2205,57 +2634,80 @@ msgstr ""
 msgid "No image sizes found."
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:45
+#. translators: %s: "see how" documentation link.
+#: src/Admin/views/models/fields/shortcode/shortcode.php:41
+#, php-format
+msgid "To display your product slider, add the following shortcode into your post, custom post types, page, widget or block editor. If adding the slider to your theme files, additionally include the surrounding PHP code, %s."
+msgstr ""
+
+#: src/Admin/views/models/fields/shortcode/shortcode.php:42
+msgid "see how"
+msgstr ""
+
+#: src/Admin/views/models/fields/shortcode/shortcode.php:43
+#: src/Includes/WooProductSlider.php:231
+msgid "Shortcode Copied to Clipboard!"
+msgstr ""
+
+#. translators: 1: start span tag, 2: close tag.
+#: src/Admin/views/models/fields/shortcode/shortcode.php:49
 #, php-format
 msgid "Unlock Your Growth with %1$sPRO%2$s"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:52
+#. translators: 1: start bold tag, 2: close tag.
+#: src/Admin/views/models/fields/shortcode/shortcode.php:56
 msgid "Showcase Your Products Like a Pro: Boost Sales with Stunning Displays!"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:58
+#: src/Admin/views/models/fields/shortcode/shortcode.php:62
 msgid "9+ Responsive Layouts"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:59
+#: src/Admin/views/models/fields/shortcode/shortcode.php:63
 msgid "30+ Pre-made Templates"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:60
+#: src/Admin/views/models/fields/shortcode/shortcode.php:64
 msgid "Advanced Query Builder"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:61
+#: src/Admin/views/models/fields/shortcode/shortcode.php:65
 msgid "Highlight Specific Products"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:62
+#: src/Admin/views/models/fields/shortcode/shortcode.php:66
 msgid "Show Best Sellers Products"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:63
+#: src/Admin/views/models/fields/shortcode/shortcode.php:67
 msgid "Promote Related Products"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:64
+#: src/Admin/views/models/fields/shortcode/shortcode.php:68
 msgid "Display Upsells & Cross-sells"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:65
+#: src/Admin/views/models/fields/shortcode/shortcode.php:69
 msgid "Live Product Filters & Search"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:66
+#: src/Admin/views/models/fields/shortcode/shortcode.php:70
 msgid "Product Badges & Rating Star"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:67
+#: src/Admin/views/models/fields/shortcode/shortcode.php:71
 msgid "160+ Customizations and More"
 msgstr ""
 
-#: src/Admin/views/models/fields/shortcode/shortcode.php:72
+#: src/Admin/views/models/fields/shortcode/shortcode.php:76
 msgid "Upgrade to Pro Now"
+msgstr ""
+
+#. translators: 1: plugin name, 2: highlighted page builder names.
+#: src/Admin/views/models/fields/shortcode/shortcode.php:84
+#, php-format
+msgid "%1$s has seamless integration with Gutenberg, Classic Editor, %2$s Bricks, Beaver, Oxygen, WPBakery Builder, etc."
 msgstr ""
 
 #: src/Admin/views/models/fields/spacing/spacing.php:96
@@ -2311,10 +2763,6 @@ msgstr ""
 
 #: src/Admin/views/models/fields/typography/typography.php:201
 msgid "Inherit"
-msgstr ""
-
-#: src/Admin/views/models/fields/typography/typography.php:203
-msgid "Center"
 msgstr ""
 
 #: src/Admin/views/models/fields/typography/typography.php:205
@@ -2448,12 +2896,10 @@ msgstr ""
 msgid "No products found"
 msgstr ""
 
+#. translators: %s: average product rating.
 #: src/Frontend/views/templates/loop/rating.php:19
-msgid "Rated"
-msgstr ""
-
-#: src/Frontend/views/templates/loop/rating.php:19
-msgid " out of 5"
+#, php-format
+msgid "Rated %s out of 5"
 msgstr ""
 
 #: src/Frontend/views/templates/loop/rating.php:21
@@ -2480,35 +2926,64 @@ msgstr ""
 msgid "Invalid shortcode data structure."
 msgstr ""
 
-#: src/Includes/WooProductSlider.php:180
-msgid "Shortcode Updated"
-msgstr ""
-
-#: src/Includes/WooProductSlider.php:181
-msgid "Shortcode Published"
+#: src/Includes/WooProductSlider.php:161
+msgid "Go Pro!"
 msgstr ""
 
 #: src/Includes/WooProductSlider.php:192
+msgid "Shortcode Updated"
+msgstr ""
+
+#: src/Includes/WooProductSlider.php:193
+msgid "Shortcode Published"
+msgstr ""
+
+#: src/Includes/WooProductSlider.php:204
 msgid "Slider Title"
 msgstr ""
 
-#: src/Includes/WooProductSlider.php:194
+#: src/Includes/WooProductSlider.php:206
 msgid "Shortcode"
 msgstr ""
 
-#: src/Includes/WooProductSlider.php:238 src/Includes/WooProductSlider.php:257
+#: src/Includes/WooProductSlider.php:258
+#: src/Includes/WooProductSlider.php:266
+#: src/Includes/WooProductSlider.php:278
 msgid "No shortcode to duplicate has been supplied!"
 msgstr ""
 
-#: src/Includes/WooProductSlider.php:320
-msgid "Shortcode creation failed, could not find original post: "
+#. translators: %s: original slider post ID.
+#: src/Includes/WooProductSlider.php:342
+#, php-format
+msgid "Shortcode creation failed, could not find original post: %s"
 msgstr ""
 
-#: src/Includes/WooProductSlider.php:335
+#: src/Includes/WooProductSlider.php:357
 msgid "Duplicate"
 msgstr ""
 
-#: src/Includes/WooProductSlider.php:395 src/Includes/WooProductSlider.php:447
-#: src/Includes/WooProductSlider.php:501
+#: src/Includes/WooProductSlider.php:418
+#: src/Includes/WooProductSlider.php:470
+#: src/Includes/WooProductSlider.php:524
 msgid "Install"
+msgstr ""
+
+#: src/Admin/GutenbergBlock/build/index.js:1
+#: src/Admin/GutenbergBlock/src/shortcode/dynamicShortcode.js:13
+msgid "-- Select a shortcode --"
+msgstr ""
+
+#: src/Admin/GutenbergBlock/build/index.js:1
+#: src/Admin/GutenbergBlock/src/index.js:31
+msgid "Use Reno Product Slider to insert a shortcode in your page."
+msgstr ""
+
+#: src/Admin/GutenbergBlock/build/index.js:1
+#: src/Admin/GutenbergBlock/src/index.js:156
+msgid "No shortcode found. "
+msgstr ""
+
+#: src/Admin/GutenbergBlock/build/index.js:1
+#: src/Admin/GutenbergBlock/src/index.js:158
+msgid "Create a shortcode now!"
 msgstr ""

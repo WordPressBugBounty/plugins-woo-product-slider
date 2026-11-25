@@ -223,7 +223,8 @@ class Frontend {
 	 */
 	public function wps_shortcode( $attributes ) {
 		if ( ! is_plugin_active_for_network( 'woocommerce/woocommerce.php' ) && ! in_array( 'woocommerce/woocommerce.php', apply_filters( 'active_plugins', get_option( 'active_plugins' ) ), true ) ) {
-			return '<div class="error"><p>You must install and activate <a target="_blank" href="https://wordpress.org/plugins/woocommerce/"><strong>WooCommerce</strong></a> plugin to make the <strong>Reno Product Slider</strong> work.</p></div>';
+			/* translators: 1: WooCommerce plugin link, 2: plugin name. */
+			return '<div class="error"><p>' . sprintf( esc_html__( 'You must install and activate %1$s plugin to make the %2$s work.', 'woo-product-slider' ), '<a target="_blank" href="https://wordpress.org/plugins/woocommerce/"><strong>WooCommerce</strong></a>', '<strong>Reno Product Slider</strong>' ) . '</p></div>';
 		}
 		shortcode_atts(
 			array(

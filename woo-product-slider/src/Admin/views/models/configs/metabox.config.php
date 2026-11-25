@@ -22,7 +22,7 @@ $prefix = 'sp_wps_shortcode_options';
 $smart_brand_plugin_link = 'smart-brands-for-woocommerce/smart-brands-for-woocommerce.php';
 $smart_brand_plugin_data = SPF_WPSP::plugin_installation_activation(
 	$smart_brand_plugin_link,
-	'Install Now',
+	__( 'Install Now', 'woo-product-slider' ),
 	'activate_plugin',
 	array(
 		'ShapedPlugin\SmartBrands\SmartBrands',
@@ -35,7 +35,7 @@ $smart_brand_plugin_data = SPF_WPSP::plugin_installation_activation(
 $quick_view_plugin_link = 'woo-quickview/woo-quick-view.php';
 $quick_view_plugin_data = SPF_WPSP::plugin_installation_activation(
 	$quick_view_plugin_link,
-	'Install Now',
+	__( 'Install Now', 'woo-product-slider' ),
 	'activate_plugin',
 	array(
 		'SP_Woo_Quick_View',
@@ -147,47 +147,47 @@ SPF_WPSP::createSection(
 				'options'    => array(
 					'slider'      => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/slider.svg' ),
-						'name'            => 'Slider',
+						'name'            => __( 'Slider', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/products-carousel-slider/',
 					),
 					'grid'        => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/grid.svg' ),
-						'name'            => 'Grid',
+						'name'            => __( 'Grid', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/products-grid/',
 					),
 					'ticker'      => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/ticker.svg' ),
-						'name'            => 'Ticker',
+						'name'            => __( 'Ticker', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/products-ticker-carousel/',
 						'pro_only'        => true,
 					),
 					'multi-row'   => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/multi_row.svg' ),
-						'name'            => 'Multi-row Carousel',
+						'name'            => __( 'Multi-row Carousel', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/multi-row-carousel/',
 						'pro_only'        => true,
 					),
 					'live-filter' => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/live_filter.svg' ),
-						'name'            => 'Live Filter',
+						'name'            => __( 'Live Filter', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/ajax-live-filter/',
 						'pro_only'        => true,
 					),
 					'masonry'     => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/masonry.svg' ),
-						'name'            => 'Masonry',
+						'name'            => __( 'Masonry', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/product-masonry/',
 						'pro_only'        => true,
 					),
 					'list'        => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/list.svg' ),
-						'name'            => 'List',
+						'name'            => __( 'List', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/products-list/',
 						'pro_only'        => true,
 					),
 					'table'       => array(
 						'image'           => SPF_WPSP::include_plugin_url( 'assets/images/layout-preset/table.svg' ),
-						'name'            => 'Table',
+						'name'            => __( 'Table', 'woo-product-slider' ),
 						'option_demo_url' => 'https://demo.renoproductslider.com/products-table/',
 						'pro_only'        => true,
 					),
@@ -202,17 +202,17 @@ SPF_WPSP::createSection(
 				'options'    => array(
 					'filter-carousel'  => array(
 						'image'    => SPF_WPSP::include_plugin_url( 'assets/images/filter-style/carousel.svg' ),
-						'name'     => 'Carousel',
+						'name'     => __( 'Carousel', 'woo-product-slider' ),
 						'pro_only' => true,
 					),
 					'filter-multi-row' => array(
 						'image'    => SPF_WPSP::include_plugin_url( 'assets/images/filter-style/multi-row.svg' ),
-						'name'     => 'Multi-row',
+						'name'     => __( 'Multi-row', 'woo-product-slider' ),
 						'pro_only' => true,
 					),
 					'live-filter-grid' => array(
 						'image'    => SPF_WPSP::include_plugin_url( 'assets/images/filter-style/live_filter.svg' ),
-						'name'     => 'Grid',
+						'name'     => __( 'Grid', 'woo-product-slider' ),
 						'pro_only' => true,
 					),
 				),
@@ -1187,13 +1187,13 @@ SPF_WPSP::createSection(
 								'subtitle'   => __( 'Select pagination alignment.', 'woo-product-slider' ),
 								'options'    => array(
 									'wpspro-align-left'   => array(
-										'name' => '<i title="Left" class="fa fa-align-left"></i>',
+										'name' => '<i title="' . esc_attr__( 'Left', 'woo-product-slider' ) . '" class="fa fa-align-left"></i>',
 									),
 									'wpspro-align-center' => array(
-										'name' => '<i title="Left" class="fa fa-align-center"></i>',
+										'name' => '<i title="' . esc_attr__( 'Center', 'woo-product-slider' ) . '" class="fa fa-align-center"></i>',
 									),
 									'wpspro-align-right'  => array(
-										'name' => '<i title="Left" class="fa fa-align-right"></i>',
+										'name' => '<i title="' . esc_attr__( 'Right', 'woo-product-slider' ) . '" class="fa fa-align-right"></i>',
 									),
 								),
 								'default'    => 'wpspro-align-center',

@@ -320,7 +320,7 @@ class Help_Page {
 					if ( isset( $plugin['active_installs'] ) ) {
 						?>
 						<div class="column-downloaded">
-						<?php echo esc_html( number_format_i18n( $plugin['active_installs'] ) ) . esc_html__( '+ Active Installations', 'woo-product-slider' ); ?>
+						<?php /* translators: %s: number of active installations. */ echo esc_html( sprintf( __( '%s+ Active Installations', 'woo-product-slider' ), number_format_i18n( $plugin['active_installs'] ) ) ); ?>
 						</div>
 									<?php
 					}
@@ -329,7 +329,7 @@ class Help_Page {
 						?>
 						<div class="column-compatibility">
 							<strong><?php esc_html_e( 'Last Updated:', 'woo-product-slider' ); ?></strong>
-							<span><?php echo esc_html( human_time_diff( $plugin['last_updated'] ) ) . ' ' . esc_html__( 'ago', 'woo-product-slider' ); ?></span>
+							<span><?php /* translators: %s: human-readable time difference. */ echo esc_html( sprintf( __( '%s ago', 'woo-product-slider' ), human_time_diff( $plugin['last_updated'] ) ) ); ?></span>
 						</div>
 									<?php
 					}
@@ -522,216 +522,216 @@ class Help_Page {
 			<section class="spwps__help lite-to-pro-page" id="lite-to-pro-tab">
 				<div class="spwps-container">
 					<div class="spwps-call-to-action-top">
-						<h2 class="spwps-section-title-help">Lite vs Pro Comparison</h2>
-						<a target="_blank" href="https://renoproductslider.com/pricing/?ref=1" class='spwps-big-btn'>Upgrade to Pro Now!</a>
+						<h2 class="spwps-section-title-help"><?php esc_html_e( 'Lite vs Pro Comparison', 'woo-product-slider' ); ?></h2>
+						<a target="_blank" href="https://renoproductslider.com/pricing/?ref=1" class='spwps-big-btn'><?php esc_html_e( 'Upgrade to Pro Now!', 'woo-product-slider' ); ?></a>
 					</div>
 					<div class="spwps-lite-to-pro-wrap">
 						<div class="spwps-features">
 							<ul>
 								<li class='spwps-header'>
-									<span class='spwps-title'>FEATURES</span>
-									<span class='spwps-free'>Lite</span>
-									<span class='spwps-pro'><i class='spwps-icon-pro'></i> PRO</span>
+									<span class='spwps-title'><?php esc_html_e( 'FEATURES', 'woo-product-slider' ); ?></span>
+									<span class='spwps-free'><?php esc_html_e( 'Lite', 'woo-product-slider' ); ?></span>
+									<span class='spwps-pro'><i class='spwps-icon-pro'></i> <?php esc_html_e( 'PRO', 'woo-product-slider' ); ?></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>All Free Version Features</span>
+									<span class='spwps-title'><?php esc_html_e( 'All Free Version Features', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-check-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Beautiful Layout Presets (Slider, Ticker, Multi-row, Grid, Live Filter, Masonry, List, and Table)</span>
+									<span class='spwps-title'><?php esc_html_e( 'Beautiful Layout Presets (Slider, Ticker, Multi-row, Grid, Live Filter, Masonry, List, and Table)', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free'><b>2</b></span>
 									<span class='spwps-pro'><b>8</b></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Pre-designed Professional Templates</span>
+									<span class='spwps-title'><?php esc_html_e( 'Pre-designed Professional Templates', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free'><b>3</b></span>
 									<span class='spwps-pro'><b>28+</b></span>
 								</li>
 																<li class='spwps-body'>
-									<span class='spwps-title'>Frontend Live Filter By Product types (New Arrivals, Featured, Best Selling, Top Rated, and On Sale)<i class="spwps-new">New</i> <i class="spwps-hot">Hot</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Frontend Live Filter By Product types (New Arrivals, Featured, Best Selling, Top Rated, and On Sale)', 'woo-product-slider' ); ?><i class="spwps-new"><?php esc_html_e( 'New', 'woo-product-slider' ); ?></i> <i class="spwps-hot"><?php esc_html_e( 'Hot', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Frontend Live Filter By Product Taxonomies (Categories, Tags, and Brands) <i class="spwps-new">New</i><i class="spwps-hot">Hot</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Frontend Live Filter By Product Taxonomies (Categories, Tags, and Brands)', 'woo-product-slider' ); ?> <i class="spwps-new"><?php esc_html_e( 'New', 'woo-product-slider' ); ?></i><i class="spwps-hot"><?php esc_html_e( 'Hot', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Create Product Custom Card/Template <i class="spwps-new">New</i> <i class="spwps-hot">Hot</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Create Product Custom Card/Template', 'woo-product-slider' ); ?> <i class="spwps-new"><?php esc_html_e( 'New', 'woo-product-slider' ); ?></i> <i class="spwps-hot"><?php esc_html_e( 'Hot', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free'><b>1</b></span>
 									<span class='spwps-pro'><b>5+</b></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Advanced Product Filtering Types (Category, Tag, Brands, Multiple Taxonomies, Best Selling, Related, Top Rated, Upsells, Cross-sells, etc.)</span>
+									<span class='spwps-title'><?php esc_html_e( 'Advanced Product Filtering Types (Category, Tag, Brands, Multiple Taxonomies, Best Selling, Related, Top Rated, Upsells, Cross-sells, etc.)', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free'>2</span>
 									<span class='spwps-pro'>17+</span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Show Products from a Specific Data Type (Simple, Group, External/Affiliate, and Variable)</span>
+									<span class='spwps-title'><?php esc_html_e( 'Show Products from a Specific Data Type (Simple, Group, External/Affiliate, and Variable)', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Show Variation as Individual Product <i class="spwps-new">New</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Show Variation as Individual Product', 'woo-product-slider' ); ?> <i class="spwps-new"><?php esc_html_e( 'New', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Show On Sale, Free, and Hidden Products, Hide Out of Stock Products</span>
+									<span class='spwps-title'><?php esc_html_e( 'Show On Sale, Free, and Hidden Products, Hide Out of Stock Products', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-check-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Hide Product without Thumbnail from the Product Sliders</span>
+									<span class='spwps-title'><?php esc_html_e( 'Hide Product without Thumbnail from the Product Sliders', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-check-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Order Product by Price and Drag and Drop</span>
+									<span class='spwps-title'><?php esc_html_e( 'Order Product by Price and Drag and Drop', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Product Content Position (Bottom, Top, Right, Left, Overlay) <i class="spwps-new">New</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Product Content Position (Bottom, Top, Right, Left, Overlay)', 'woo-product-slider' ); ?> <i class="spwps-new"><?php esc_html_e( 'New', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free'><b>1</b></span>
 									<span class='spwps-pro'><b>5</b></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Product Item Border, Radius, BoxShadow, Background, Inner Padding, etc.</span>
+									<span class='spwps-title'><?php esc_html_e( 'Product Item Border, Radius, BoxShadow, Background, Inner Padding, etc.', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Configure Overlay Content Position, Visibility, Color Type, etc.</span>
+									<span class='spwps-title'><?php esc_html_e( 'Configure Overlay Content Position, Visibility, Color Type, etc.', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Ajax Product Search and Equalize Product Height</span>
+									<span class='spwps-title'><?php esc_html_e( 'Ajax Product Search and Equalize Product Height', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Multiple Ajax Paginations (Number, Load More, Infinite) and Show Per Page /Click</span>
+									<span class='spwps-title'><?php esc_html_e( 'Multiple Ajax Paginations (Number, Load More, Infinite) and Show Per Page /Click', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Product Name Length Limit Type (Word, Character, Line)</span>
+									<span class='spwps-title'><?php esc_html_e( 'Product Name Length Limit Type (Word, Character, Line)', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Show/Hide Product Description (Full, Short, Limit, Read More, etc.)</span>
+									<span class='spwps-title'><?php esc_html_e( 'Show/Hide Product Description (Full, Short, Limit, Read More, etc.)', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Show Hide Product Category, Review Count, Quantities, Wishlist, and Compare</span>
+									<span class='spwps-title'><?php esc_html_e( 'Show Hide Product Category, Review Count, Quantities, Wishlist, and Compare', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Show Product Price, Rating, Add To Cart, Brands, Quick View</span>
+									<span class='spwps-title'><?php esc_html_e( 'Show Product Price, Rating, Add To Cart, Brands, Quick View', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-check-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Strip All HTML Tags from the Description Content</span>
+									<span class='spwps-title'><?php esc_html_e( 'Strip All HTML Tags from the Description Content', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Product Image Custom Dimensions and Retina Ready Supported</span>
+									<span class='spwps-title'><?php esc_html_e( 'Product Image Custom Dimensions and Retina Ready Supported', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Enable Product Image Flipping and Lazy Load</span>
+									<span class='spwps-title'><?php esc_html_e( 'Enable Product Image Flipping and Lazy Load', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Powerful Lightbox Options for Product Image</span>
+									<span class='spwps-title'><?php esc_html_e( 'Powerful Lightbox Options for Product Image', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Zoom In, Zoom Out, and Grayscale Modes for Product Images</span>
+									<span class='spwps-title'><?php esc_html_e( 'Zoom In, Zoom Out, and Grayscale Modes for Product Images', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Vertical Carousel Orientation, Fade effect, Slide to Scroll, Multi-row Carousel</span>
+									<span class='spwps-title'><?php esc_html_e( 'Vertical Carousel Orientation, Fade effect, Slide to Scroll, Multi-row Carousel', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Powerful Carousel Settings (AutoPlay, AutoPlay Delay, Direction, Navigation, Pagination, etc.)</span>
+									<span class='spwps-title'><?php esc_html_e( 'Powerful Carousel Settings (AutoPlay, AutoPlay Delay, Direction, Navigation, Pagination, etc.)', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Upsells and Crosssells Products Slider to Boost sales <i class="spwps-hot">Hot</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Upsells and Crosssells Products Slider to Boost sales', 'woo-product-slider' ); ?> <i class="spwps-hot"><?php esc_html_e( 'Hot', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Create Engaging Related Product Slider <i class="spwps-hot">Hot</i></span>
+									<span class='spwps-title'><?php esc_html_e( 'Create Engaging Related Product Slider', 'woo-product-slider' ); ?> <i class="spwps-hot"><?php esc_html_e( 'Hot', 'woo-product-slider' ); ?></i></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Replace the Shop/Product, Category, Tag, and Search Pages default layout with the Customized Product Sliders/Grids/Tables</span>
+									<span class='spwps-title'><?php esc_html_e( 'Replace the Shop/Product, Category, Tag, and Search Pages default layout with the Customized Product Sliders/Grids/Tables', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Template Modification from the Theme Directory</span>
+									<span class='spwps-title'><?php esc_html_e( 'Template Modification from the Theme Directory', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Export or Import Product Sliders/Grids/Tables</span>
+									<span class='spwps-title'><?php esc_html_e( 'Export or Import Product Sliders/Grids/Tables', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-check-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Stylize your Product Slider/Grid Typography with 1500+ Google Fonts</span>
+									<span class='spwps-title'><?php esc_html_e( 'Stylize your Product Slider/Grid Typography with 1500+ Google Fonts', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>All Premium Features, Security Enhancements, and Compatibility</span>
+									<span class='spwps-title'><?php esc_html_e( 'All Premium Features, Security Enhancements, and Compatibility', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 								<li class='spwps-body'>
-									<span class='spwps-title'>Priority Top-notch Support</span>
+									<span class='spwps-title'><?php esc_html_e( 'Priority Top-notch Support', 'woo-product-slider' ); ?></span>
 									<span class='spwps-free spwps-close-icon'></span>
 									<span class='spwps-pro spwps-check-icon'></span>
 								</li>
 							</ul>
 						</div>
 						<div class="spwps-upgrade-to-pro">
-							<h2 class='spwps-section-title-help'>Upgrade To PRO & Enjoy Advanced Features!</h2>
-							<span class='spwps-section-subtitle'>Already, <b>30,000+</b> people are using Reno Product Slider on their websites to create beautiful showcase, why won’t you!</span>
+							<h2 class='spwps-section-title-help'><?php esc_html_e( 'Upgrade To PRO & Enjoy Advanced Features!', 'woo-product-slider' ); ?></h2>
+							<span class='spwps-section-subtitle'><?php /* translators: %s: number of users. */ echo wp_kses_post( sprintf( esc_html__( 'Already, %s people are using Reno Product Slider on their websites to create beautiful showcase, why won’t you!', 'woo-product-slider' ), '<b>30,000+</b>' ) ); ?></span>
 							<div class="spwps-upgrade-to-pro-btn">
 								<div class="spwps-action-btn">
-									<a target="_blank" href="https://renoproductslider.com/pricing/?ref=1" class='spwps-big-btn'>Upgrade to Pro Now!</a>
-									<span class='spwps-small-paragraph'>14-Day No-Questions-Asked <a target="_blank" href="https://shapedplugin.com/refund-policy/">Refund Policy</a></span>
+									<a target="_blank" href="https://renoproductslider.com/pricing/?ref=1" class='spwps-big-btn'><?php esc_html_e( 'Upgrade to Pro Now!', 'woo-product-slider' ); ?></a>
+									<span class='spwps-small-paragraph'><?php /* translators: %s: "Refund Policy" link. */ echo wp_kses_post( sprintf( esc_html__( '14-Day No-Questions-Asked %s', 'woo-product-slider' ), '<a target="_blank" href="https://shapedplugin.com/refund-policy/">' . esc_html__( 'Refund Policy', 'woo-product-slider' ) . '</a>' ) ); ?></span>
 								</div>
-								<a target="_blank" href="https://renoproductslider.com/" class='spwps-big-btn-border'>See All Features</a>
-								<a target="_blank" href="https://demo.renoproductslider.com/products-carousel-slider/" class='spwps-big-btn-border spwps-live-pro-demo'>Pro Live Demo</a>
+								<a target="_blank" href="https://renoproductslider.com/" class='spwps-big-btn-border'><?php esc_html_e( 'See All Features', 'woo-product-slider' ); ?></a>
+								<a target="_blank" href="https://demo.renoproductslider.com/products-carousel-slider/" class='spwps-big-btn-border spwps-live-pro-demo'><?php esc_html_e( 'Pro Live Demo', 'woo-product-slider' ); ?></a>
 							</div>
 						</div>
 					</div>
 					<div class="spwps-testimonial">
 						<div class="spwps-testimonial-title-section">
-							<span class='spwps-testimonial-subtitle'>NO NEED TO TAKE OUR WORD FOR IT</span>
-							<h2 class="spwps-section-title-help">Our Users Love Reno Product Slider Pro!</h2>
+							<span class='spwps-testimonial-subtitle'><?php esc_html_e( 'NO NEED TO TAKE OUR WORD FOR IT', 'woo-product-slider' ); ?></span>
+							<h2 class="spwps-section-title-help"><?php esc_html_e( 'Our Users Love Reno Product Slider Pro!', 'woo-product-slider' ); ?></h2>
 						</div>
 						<div class="spwps-testimonial-wrap">
 							<div class="spwps-testimonial-area">
@@ -790,7 +790,7 @@ class Help_Page {
 			<!-- Recommended Page -->
 			<section id="recommended-tab" class="spwps-recommended-page">
 				<div class="spwps-container">
-					<h2 class="spwps-section-title-help">Enhance your Website with our Free Robust Plugins</h2>
+					<h2 class="spwps-section-title-help"><?php esc_html_e( 'Enhance your Website with our Free Robust Plugins', 'woo-product-slider' ); ?></h2>
 					<div class="spwps-wp-list-table plugin-install-php">
 						<div class="spwps-recommended-plugins" id="the-list">
 							<?php
@@ -806,17 +806,17 @@ class Help_Page {
 				<div class="spwps-container">
 					<div class="spwps-about-box">
 						<div class="spwps-about-info">
-							<h3>The Best WooCommerce Product Slider plugin by ShapedPlugin Team</h3>
-							<p>At <b>ShapedPlugin LLC</b>, we are committed to helping WooCommerce store owners increase their sales with the help of various easy sales booster plugins. However, we understand the importance of highlighting specific products in strategic positions of the shop to make it easier for customers to find them.</p>
-							<p>Our plugin provides a simple and convenient solution to display unlimited, visually captivating product sliders, grids, masonry, and tables for WooCommerce shops. We're confident you'll find it a game-changer!</p>
+							<h3><?php esc_html_e( 'The Best WooCommerce Product Slider plugin by ShapedPlugin Team', 'woo-product-slider' ); ?></h3>
+							<p><?php /* translators: %s: company name. */ echo wp_kses_post( sprintf( esc_html__( 'At %s, we are committed to helping WooCommerce store owners increase their sales with the help of various easy sales booster plugins. However, we understand the importance of highlighting specific products in strategic positions of the shop to make it easier for customers to find them.', 'woo-product-slider' ), '<b>ShapedPlugin LLC</b>' ) ); ?></p>
+							<p><?php esc_html_e( 'Our plugin provides a simple and convenient solution to display unlimited, visually captivating product sliders, grids, masonry, and tables for WooCommerce shops. We\'re confident you\'ll find it a game-changer!', 'woo-product-slider' ); ?></p>
 							<div class="spwps-about-btn">
-								<a target="_blank" href="https://renoproductslider.com/" class='spwps-medium-btn'>Explore Reno Product Slider</a>
-								<a target="_blank" href="https://shapedplugin.com/about-us/" class='spwps-medium-btn spwps-arrow-btn'>More About Us <i class="spwps-icon-button-arrow-icon"></i></a>
+								<a target="_blank" href="https://renoproductslider.com/" class='spwps-medium-btn'><?php esc_html_e( 'Explore Reno Product Slider', 'woo-product-slider' ); ?></a>
+								<a target="_blank" href="https://shapedplugin.com/about-us/" class='spwps-medium-btn spwps-arrow-btn'><?php esc_html_e( 'More About Us', 'woo-product-slider' ); ?> <i class="spwps-icon-button-arrow-icon"></i></a>
 							</div>
 						</div>
 						<div class="spwps-about-img">
 							<img src="<?php echo esc_url( SP_WPS_URL . 'Admin/HelpPage/img/shapedplugin-team.jpg' ); ?>" alt="ShapedPlugin Team">
-							<span>Team ShapedPlugin LLC at WordCamp Sylhet</span>
+							<span><?php esc_html_e( 'Team ShapedPlugin LLC at WordCamp Sylhet', 'woo-product-slider' ); ?></span>
 						</div>
 					</div>
 					<?php
@@ -839,79 +839,79 @@ class Help_Page {
 					if ( isset( $plugin_icon['wp-expand-tabs-free'] ) ) :
 						?>
 					<div class="spwps-our-plugin-list">
-						<h3 class="spwps-section-title-help">Upgrade your Website with our High-quality Plugins!</h3>
+						<h3 class="spwps-section-title-help"><?php esc_html_e( 'Upgrade your Website with our High-quality Plugins!', 'woo-product-slider' ); ?></h3>
 						<div class="spwps-our-plugin-list-wrap">
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://wpcarousel.io/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['wp-carousel-free'] ); ?>" alt="WP Carousel">
 								<h4>WP Carousel</h4>
-								<p>The most powerful and user-friendly multi-purpose carousel, slider, & gallery plugin for WordPress.</p>
+								<p><?php esc_html_e( 'The most powerful and user-friendly multi-purpose carousel, slider, & gallery plugin for WordPress.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://realtestimonials.io/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['testimonial-free'] ); ?>" alt="Real Testimonials">
 								<h4>Real Testimonials</h4>
-								<p>Simply collect, manage, and display Testimonials on your website and boost conversions.</p>
+								<p><?php esc_html_e( 'Simply collect, manage, and display Testimonials on your website and boost conversions.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://smartpostshow.com/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $smart_post_icon ); ?>" alt="Smart Post">
 								<h4>Smart Post</h4>
-								<p>Filter and display posts (any post types), pages, taxonomy, custom taxonomy, and custom field, in beautiful layouts.</p>
+								<p><?php esc_html_e( 'Filter and display posts (any post types), pages, taxonomy, custom taxonomy, and custom field, in beautiful layouts.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://renoproductgallery.com/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['gallery-slider-for-woocommerce'] ); ?>" alt="Reno Product Gallery">
 								<h4>Reno Product Gallery</h4>
-								<p>Product gallery slider and additional variation images gallery for WooCommerce and boost your sales.</p>
+								<p><?php esc_html_e( 'Product gallery slider and additional variation images gallery for WooCommerce and boost your sales.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://getwpteam.com/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['team-free'] ); ?>" alt="Smart Team">
 								<h4>Smart Team</h4>
-								<p>Display your team members smartly who are at the heart of your company or organization!</p>
+								<p><?php esc_html_e( 'Display your team members smartly who are at the heart of your company or organization!', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://logocarousel.com/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['logo-carousel-free'] ); ?>" alt="Logo Carousel">
 								<h4>Logo Carousel</h4>
-								<p>Showcase a group of logo images with Title, Description, Tooltips, Links, and Popup as a grid or in a carousel.</p>
+								<p><?php esc_html_e( 'Showcase a group of logo images with Title, Description, Tooltips, Links, and Popup as a grid or in a carousel.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://easyaccordion.io/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['easy-accordion-free'] ); ?>" alt="Easy Accordion">
 								<h4>Easy Accordion</h4>
-								<p>Minimize customer support by offering comprehensive FAQs and increasing conversions.</p>
+								<p><?php esc_html_e( 'Minimize customer support by offering comprehensive FAQs and increasing conversions.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://shapedplugin.com/reno-product-category/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['woo-category-slider-grid'] ); ?>" alt="Reno Product Category">
 								<h4>Reno Product Category</h4>
-								<p>Display by filtering the list of categories aesthetically and boosting sales.</p>
+								<p><?php esc_html_e( 'Display by filtering the list of categories aesthetically and boosting sales.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://wptabs.com/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['wp-expand-tabs-free'] ); ?>" alt="Smart Tabs">
 								<h4>Smart Tabs</h4>
-								<p>Display tabbed content smartly & quickly on your WordPress site without coding skills.</p>
+								<p><?php esc_html_e( 'Display tabbed content smartly & quickly on your WordPress site without coding skills.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://shapedplugin.com/reno-quick-view/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['woo-quickview'] ); ?>" alt="Reno Quick View">
 								<h4>Reno Quick View</h4>
-								<p>Quickly view product information with smooth animation via AJAX in a nice Modal without opening the product page.</p>
+								<p><?php esc_html_e( 'Quickly view product information with smooth animation via AJAX in a nice Modal without opening the product page.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://shapedplugin.com/smart-brands/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['smart-brands-for-woocommerce'] ); ?>" alt="Smart Brands for WooCommerce">
 								<h4>Smart Brands for WooCommerce</h4>
-								<p>Smart Brands for WooCommerce Pro helps you display product brands in an attractive way on your online store.</p>
+								<p><?php esc_html_e( 'Smart Brands for WooCommerce Pro helps you display product brands in an attractive way on your online store.', 'woo-product-slider' ); ?></p>
 							</a>
 							<a target="_blank" class="spwps-our-plugin-list-box" href="https://shapedplugin.com/smart-swatches-for-woocommerce/?ref=1">
 								<i class="spwps-icon-button-arrow-icon"></i>
 								<img src="<?php echo esc_url( $plugin_icon['smart-swatches'] ); ?>" alt="Smart Swatches for WooCommerce">
 								<h4>Smart Swatches for WooCommerce</h4>
-								<p>Appealing color, image, and button variation swatches on your WooCommerce Shop and Product pages in minutes to increase sales.</p>
+								<p><?php esc_html_e( 'Appealing color, image, and button variation swatches on your WooCommerce Shop and Product pages in minutes to increase sales.', 'woo-product-slider' ); ?></p>
 							</a>
 						</div>
 					</div>
