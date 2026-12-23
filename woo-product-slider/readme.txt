@@ -5,8 +5,8 @@ Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.0
 WC requires at least: 4.5
-WC tested up to: 11.3
-Stable tag: 2.9.3
+WC tested up to: 11.4
+Stable tag: 2.9.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -20,7 +20,7 @@ Display your WooCommerce products in a responsive Product Slider, Product Carous
 
 The plugin includes a built-in Shortcode Generator with a user-friendly interface, so you can quickly create and customize product sliders without coding.
 
-[youtube https://www.youtube.com/watch?v=GAxIh2a22r8&list=PLoUb-7uG-5jM6fpnrjHGUXkA9W6M2rzCG]
+[youtube https://www.youtube.com/watch?v=lqe8SKiG_Ns]
 
 
 [__Live Demo__](https://demo.renoproductslider.com/lite-version-demo/) | [__Documentation__](https://docs.renoproductslider.com/guide/getting-started/introduction) | [__Support__](https://shapedplugin.com/create-new-ticket) | [__Upgrade to Pro!__](https://renoproductslider.com/pricing/?ref=1)
@@ -173,8 +173,16 @@ Go to <a href="https://renoproductslider.com/pricing/?ref=1">PRO Version</a> pag
 
 == Changelog ==
 
+= 2.9.4 - Dec 23, 2026 =
+* Improved: The Custom CSS option is now available only to users who can add unfiltered HTML.
+* Fixed: Editing and deleting sliders is now limited to users with the slider management permission, so other roles can no longer change them.
+* Fixed: Draft, private, scheduled, and password-protected sliders are no longer shown to visitors.
+* Fixed: The slider output security has been enhanced.
+* Updated: The language (.pot) file.
+* Tested: Compatibility confirmed with WooCommerce 11.4.1.
+
 = 2.9.3 - Nov 25, 2026 =
-* New: German, Spanish, French, Italian, Japanese, and Dutch translations bundled, so the plugin works in these languages right away.
+* New: German, Spanish, French, Italian, Japanese, and Dutch translations bundled, so the plugin will speak to you in your native language.
 * Improved: All admin, Help page, notice, and block editor text is now translatable.
 * Fixed: Creating sliders, saving slider settings, and using Live Preview are now limited to users with the slider management permission.
 * Updated: The language (.pot) file.

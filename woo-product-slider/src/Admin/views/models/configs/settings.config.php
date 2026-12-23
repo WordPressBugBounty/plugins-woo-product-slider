@@ -138,11 +138,12 @@ SPF_WPSP::createSection(
 		'icon'   => '<i class="spwps-tab-icon sp-wps-icon-code"></i>',
 		'fields' => array(
 			array(
-				'id'       => 'custom_css',
-				'type'     => 'code_editor',
-				'title'    => __( 'Custom CSS', 'woo-product-slider' ),
-				'sanitize' => 'wp_strip_all_tags',
-				'settings' => array(
+				'id'         => 'custom_css',
+				'type'       => 'code_editor',
+				'title'      => __( 'Custom CSS', 'woo-product-slider' ),
+				'sanitize'   => 'wp_strip_all_tags',
+				'capability' => 'unfiltered_html',
+				'settings'   => array(
 					'theme' => 'default',
 					'mode'  => 'css',
 				),

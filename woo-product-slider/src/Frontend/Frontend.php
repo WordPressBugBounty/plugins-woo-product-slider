@@ -48,7 +48,7 @@ class Frontend {
 			wp_enqueue_style( 'sp-wps-style' );
 			/* Load dynamic style in the header based on found shortcode on the page. */
 			$dynamic_style = self::load_dynamic_style( $found_generator_id );
-			wp_add_inline_style( 'sp-wps-style', ( $dynamic_style['dynamic_css'] ) );
+			wp_add_inline_style( 'sp-wps-style', wp_strip_all_tags( $dynamic_style['dynamic_css'] ) );
 		}
 	}
 
@@ -158,7 +158,7 @@ class Frontend {
 		// If multiple shortcode found in the page.
 		if ( is_array( $found_generator_id ) ) {
 			foreach ( $found_generator_id as $post_id ) {
-				if ( $post_id && is_numeric( $post_id ) && get_post_status( $post_id ) !== 'trash' ) {
+				if ( $post_id && is_numeric( $post_id ) && Helper::can_show_slider( $post_id ) ) {
 					$shortcode_data = get_post_meta( $post_id, 'sp_wps_shortcode_options', true );
 					require SP_WPS_PATH . 'Frontend/views/partials/dynamic-style.php';
 				}
@@ -233,7 +233,7 @@ class Frontend {
 			$attributes,
 			'reno_product_slider'
 		);
-		if ( empty( $attributes['id'] ) || 'sp_wps_shortcodes' !== get_post_type( $attributes['id'] ) || 'trash' === get_post_status( $attributes['id'] ) ) {
+		if ( empty( $attributes['id'] ) || ! Helper::can_show_slider( $attributes['id'] ) ) {
 			return;
 		}
 		$post_id            = esc_attr( intval( $attributes['id'] ) );

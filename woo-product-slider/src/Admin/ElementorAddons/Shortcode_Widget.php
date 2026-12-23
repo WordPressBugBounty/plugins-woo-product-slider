@@ -138,7 +138,10 @@ class Shortcode_Widget extends \Elementor\Widget_Base {
 			return;
 		}
 
-		$post_id = esc_attr( $sp_wpsp_shortcode );
+		$post_id = absint( $sp_wpsp_shortcode );
+		if ( ! Helper::can_show_slider( $post_id ) ) {
+			return;
+		}
 
 		if ( \Elementor\Plugin::$instance->editor->is_edit_mode() ) {
 			$shortcode_data     = get_post_meta( $post_id, 'sp_wps_shortcode_options', true );

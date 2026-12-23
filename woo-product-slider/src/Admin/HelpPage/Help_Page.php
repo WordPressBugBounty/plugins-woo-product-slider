@@ -12,7 +12,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }  // if direct access.
 
-use ShapedPlugin\WooProductSlider\Admin\Notices\Rebrand_Notice;
 
 /**
  * The help class for the woo-product-slider
@@ -219,7 +218,7 @@ class Help_Page {
 								'rating'            => $pl['rating'],
 								'num_ratings'       => $pl['num_ratings'],
 								'short_description' => $pl['short_description'],
-								'icons'             => $pl['icons']['2x'],
+								'icons'             => $pl['icons']['2x'] ?? $pl['icons']['1x'] ?? '',
 							);
 						}
 					}
@@ -235,7 +234,7 @@ class Help_Page {
 
 			foreach ( $plugins_arr as $plugin ) {
 				$plugin_slug = $plugin['slug'];
-				$plugin_icon = $plugin['icons'];
+				$plugin_icon = $plugin['icons'] ?? '';
 				if ( isset( self::$plugins[ $plugin_slug ] ) ) {
 					$plugin_file = self::$plugins[ $plugin_slug ];
 				} else {
@@ -403,13 +402,6 @@ class Help_Page {
 			if ( isset( $wp_filter['all_admin_notices'] ) ) {
 				unset( $wp_filter['all_admin_notices'] );
 			}
-
-			// The purge above drops every notice, third-party ones included. Put the
-			// rebrand announcement back: it is a one-off, site-wide dismissible bar
-			// that has to reach people who land straight on this page. Its own
-			// stylesheet and dismiss script are already enqueued by then, because
-			// this runs on admin_print_scripts, after admin_enqueue_scripts.
-			add_action( 'admin_notices', array( Rebrand_Notice::instance(), 'render_rebrand_notice' ) );
 		}
 	}
 

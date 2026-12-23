@@ -15,7 +15,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 use ShapedPlugin\WooProductSlider\Admin\views\models\classes\SPF_WPSP;
 use ShapedPlugin\WooProductSlider\Admin\Notices\Dashboard_Notice;
-use ShapedPlugin\WooProductSlider\Admin\Notices\Rebrand_Notice;
 use ShapedPlugin\WooProductSlider\Admin\DBUpdates;
 use ShapedPlugin\WooProductSlider\Admin\HelpPage\Help_Page;
 use ShapedPlugin\WooProductSlider\Admin\Helper\SP_WPS_WQV;
@@ -32,7 +31,6 @@ class Admin {
 	public function __construct() {
 		new SPF_WPSP();
 		new Dashboard_Notice();
-		Rebrand_Notice::instance();
 		new DBUpdates();
 		new Help_Page();
 		new SP_WPS_WQV();
@@ -92,9 +90,22 @@ class Admin {
 				'menu_position'   => 25,
 				'query_var'       => false,
 				'capability_type' => 'post',
+				// Creating, editing and deleting sliders needs the same permission as their
+				// screens: core APIs such as XML-RPC and Quick Edit check these, not show_ui.
 				'capabilities'    => array(
-					'create_posts' => $capability,
+					'create_posts'           => $capability,
+					'edit_posts'             => $capability,
+					'edit_others_posts'      => $capability,
+					'edit_published_posts'   => $capability,
+					'edit_private_posts'     => $capability,
+					'publish_posts'          => $capability,
+					'read_private_posts'     => $capability,
+					'delete_posts'           => $capability,
+					'delete_others_posts'    => $capability,
+					'delete_published_posts' => $capability,
+					'delete_private_posts'   => $capability,
 				),
+				// Kept explicit: a capabilities array would otherwise turn it off.
 				'map_meta_cap'    => true,
 				'supports'        => array(
 					'title',

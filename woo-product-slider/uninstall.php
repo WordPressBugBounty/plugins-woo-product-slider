@@ -11,6 +11,11 @@
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
 
+// Delete shared offer notice data unless another ShapedPlugin plugin uses it. Must run before main.php.
+if ( ! class_exists( 'ShapedPlugin_Offer_Notice', false ) ) {
+	delete_option( 'shapedplugin_offer_notice_dismissed' );
+}
+
 /**
  * Delete plugin data function.
  *

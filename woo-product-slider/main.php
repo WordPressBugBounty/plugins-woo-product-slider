@@ -3,7 +3,7 @@
  * Plugin Name:     Reno Product Slider (formerly Product Slider for WooCommerce)
  * Plugin URI:      https://renoproductslider.com/?ref=1
  * Description:     Slide your WooCommerce Products in a tidy and professional slider or carousel with an easy-to-use and intuitive Shortcode Generator.
- * Version:         2.9.3
+ * Version:         2.9.4
  * Author:          ShapedPlugin LLC
  * Author URI:      https://shapedplugin.com/
  * License:         GPLv3
@@ -12,7 +12,7 @@
  * Requires PHP: 7.0
  * Requires Plugins: woocommerce
  * WC requires at least: 4.5
- * WC tested up to: 11.3
+ * WC tested up to: 11.4
  * Text Domain:     woo-product-slider
  * Domain Path:     /languages
  *
@@ -27,7 +27,7 @@ if ( ! defined( 'SP_WPS_NAME' ) ) {
 	define( 'SP_WPS_NAME', 'woo-product-slider' );
 }
 if ( ! defined( 'SP_WPS_VERSION' ) ) {
-	define( 'SP_WPS_VERSION', '2.9.3' );
+	define( 'SP_WPS_VERSION', '2.9.4' );
 }
 if ( ! defined( 'SP_WPS_PATH' ) ) {
 	define( 'SP_WPS_PATH', plugin_dir_path( __FILE__ ) . 'src/' );
@@ -122,20 +122,38 @@ add_action(
  */
 function sp_woo_product_slider() {
 	if ( is_admin() ) {
-		/**
-		 * Shared ShapedPlugin BFCM notice. Only one notice renders even when
-		 * several ShapedPlugin free plugins are active.
-		 */
-		require_once SP_WPS_PATH . 'Admin/Notices/shapedplugin-bfcm-notice.php';
+		// Shared ShapedPlugin offer notice.
+		require_once SP_WPS_PATH . 'Admin/Notices/offer-notice/shapedplugin-offer-notice.php';
 
-		ShapedPlugin_BFCM_Notice_2026::register(
-			array(
-				'slug'       => 'woo-product-slider',
-				'name'       => 'Reno Product Slider Pro',
-				'image'      => SP_WPS_URL . 'Admin/assets/images/offer-banner/bfcm-notice-2026.webp',
-				'link'       => 'https://renoproductslider.com/pricing/?utm_source=dashboard&utm_medium=rps_dealbutton&utm_campaign=bfcm26',
-				'post_types' => array( 'sp_wps_shortcodes' ),
-			)
+		// On init, so translations don't load too early.
+		add_action(
+			'init',
+			function () {
+				ShapedPlugin_Offer_Notice::register(
+					array(
+						'slug'       => 'woo-product-slider',
+						'icon'       => SP_WPS_URL . 'Admin/assets/images/offer-banner/offer-notice-icon.webp',
+						'post_types' => array( 'sp_wps_shortcodes' ),
+						'campaign'   => array(
+							'id'       => 'holiday-2026',
+							'start'    => '2026-12-22T00:00:00-05:00',
+							'end'      => '2027-01-07T20:59:59-05:00', // 3h before the store sale ends.
+							'type'     => 'bar',
+							'name'     => 'Reno Product Slider Pro',
+							'discount' => '50%',
+							'link'     => 'https://renoproductslider.com/pricing/?utm_source=dashboard&utm_medium=rps_dealbutton&utm_campaign=holiday27',
+							'strings'  => array(
+								'heading' => __( 'Holiday & New Year Sale:', 'woo-product-slider' ),
+								/* translators: 1: Pro plugin name, 2: discount, e.g. 50% */
+								'message' => __( 'get %1$s at up to <strong>%2$s off</strong>.', 'woo-product-slider' ),
+								'button'  => __( 'Upgrade now', 'woo-product-slider' ),
+								'dismiss' => __( 'Dismiss this offer', 'woo-product-slider' ),
+								'label'   => __( 'Holiday sale offer', 'woo-product-slider' ),
+							),
+						),
+					)
+				);
+			}
 		);
 	}
 

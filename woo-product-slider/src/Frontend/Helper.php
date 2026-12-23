@@ -21,6 +21,27 @@ if ( ! defined( 'ABSPATH' ) ) {
 class Helper {
 
 	/**
+	 * Whether a slider may be shown on the current request.
+	 *
+	 * A slider renders only when it is a published sp_wps_shortcodes post, or one the
+	 * current user can read (an administrator previewing a draft), and it is not
+	 * password protected.
+	 *
+	 * @param int $post_id Slider ID.
+	 * @return bool
+	 */
+	public static function can_show_slider( $post_id ) {
+		$post = get_post( absint( $post_id ) );
+		if ( ! $post || 'sp_wps_shortcodes' !== $post->post_type || 'trash' === $post->post_status ) {
+			return false;
+		}
+		if ( 'publish' !== $post->post_status && ! current_user_can( 'read_post', $post->ID ) ) {
+			return false;
+		}
+		return ! post_password_required( $post );
+	}
+
+	/**
 	 * Custom Template locator.
 	 *
 	 * @param  mixed $template_name template name.
@@ -292,11 +313,16 @@ class Helper {
 
 		$item_class = ( 'grid' === $layout_preset ) ? 'sp-wps-col-xl-' . $number_of_column['number1'] . ' sp-wps-col-lg-' . $number_of_column['number2'] . ' sp-wps-col-md-' . $number_of_column['number3'] . ' sp-wps-col-sm-' . $number_of_column['number4'] . '' : '';
 
-		$slider_data = ' data-layout="' . $layout_preset . '"';
+		// The values below land in an HTML attribute and in the JSON inside it: numbers
+		// are cast and the layout name is attribute-escaped.
+		$num         = static function ( $value ) {
+			return is_numeric( $value ) ? 0 + $value : 0;
+		};
+		$slider_data = ' data-layout="' . esc_attr( $layout_preset ) . '"';
 		$class       = 'wpsf-grid-item ';
 		if ( 'slider' === $layout_preset ) {
 			$class       = ' swiper-slide';
-			$slider_data = 'data-swiper=\'{ "pauseOnHover": ' . $pause_on_hover . ', "infinite": ' . $carousel_infinite . ', "slidesToShow": ' . $number_of_column['number1'] . ', "speed": ' . $scroll_speed . ',"spaceBetween": ' . $product_margin . ', "autoplay": ' . $auto_play . ', "autoplaySpeed": ' . $auto_play_speed . ', "swipe": ' . $carousel_swipe . ', "draggable": ' . $carousel_draggable . ',"freeMode":' . $carousel_free_mode . ',"carousel_accessibility": ' . $carousel_tab_key_nav . ',"mousewheel": ' . $carousel_mouse_wheel . ',"adaptiveHeight": ' . $adaptive_height . ', "slidesPerView":{"lg_desktop":' . $number_of_column['number1'] . ', "desktop":' . $number_of_column['number2'] . ', "tablet":' . $number_of_column['number3'] . ', "mobile":' . $number_of_column['number4'] . '} }\'';
+			$slider_data = 'data-swiper=\'{ "pauseOnHover": ' . $pause_on_hover . ', "infinite": ' . $carousel_infinite . ', "slidesToShow": ' . $num( $number_of_column['number1'] ) . ', "speed": ' . $num( $scroll_speed ) . ',"spaceBetween": ' . $num( $product_margin ) . ', "autoplay": ' . $auto_play . ', "autoplaySpeed": ' . $num( $auto_play_speed ) . ', "swipe": ' . $carousel_swipe . ', "draggable": ' . $carousel_draggable . ',"freeMode":' . $carousel_free_mode . ',"carousel_accessibility": ' . $carousel_tab_key_nav . ',"mousewheel": ' . $carousel_mouse_wheel . ',"adaptiveHeight": ' . $adaptive_height . ', "slidesPerView":{"lg_desktop":' . $num( $number_of_column['number1'] ) . ', "desktop":' . $num( $number_of_column['number2'] ) . ', "tablet":' . $num( $number_of_column['number3'] ) . ', "mobile":' . $num( $number_of_column['number4'] ) . '} }\'';
 			wp_enqueue_script( 'sp-wps-swiper-js' );
 		}
 		include self::wps_locate_template( 'carousel.php' );

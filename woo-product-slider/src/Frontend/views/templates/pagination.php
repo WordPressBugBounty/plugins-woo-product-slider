@@ -19,7 +19,7 @@ $shortcode_query->max_num_pages = ceil( (int) $total_posts / (int) $products_per
 $big                            = 999999999;
 
 if ( ( $shortcode_query->max_num_pages > 1 && $grid_pagination ) ) {
-	$grid_pagination_data  = '<div class="wps-pagination ' . $grid_pagination_alignment . '">';
+	$grid_pagination_data  = '<div class="wps-pagination ' . esc_attr( $grid_pagination_alignment ) . '">';
 	$current_page =  isset( $_GET[ "$paged_var" ] ) ? wp_unslash( $_GET[ "$paged_var" ] ) : 1; // phpcs:ignore -- WordPress.Security.NonceVerification -- read-only operation, so can safely ignore it.
 	$args                  = array(
 		'format'    => '?paged' . $post_id . '=%#%',

@@ -58,32 +58,6 @@ if ( ! function_exists( 'spwps_get_icons' ) ) {
 	add_action( 'wp_ajax_spwps-get-icons', 'spwps_get_icons' );
 }
 
-if ( ! function_exists( 'spwps_reset_ajax' ) ) {
-
-	/**
-	 *
-	 * Reset Ajax
-	 *
-	 * @since 1.0.0
-	 * @version 1.0.0
-	 */
-	function spwps_reset_ajax() {
-		$capability      = apply_filters( 'sp_wps_shortcodes_ui_permission', 'manage_options' );
-		$is_user_capable = current_user_can( $capability ) ? true : false;
-		$nonce           = isset( $_POST['nonce'] ) ? sanitize_text_field( wp_unslash( $_POST['nonce'] ) ) : '';
-
-		if ( ! wp_verify_nonce( $nonce, 'spwps_backup_nonce' ) || ! $is_user_capable ) {
-			wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'woo-product-slider' ) ) );
-		}
-		$unique = ( ! empty( $_POST['unique'] ) ) ? sanitize_text_field( wp_unslash( $_POST['unique'] ) ) : '';
-		// Success.
-		delete_option( $unique );
-
-		wp_send_json_success();
-	}
-	add_action( 'wp_ajax_spwps-reset', 'spwps_reset_ajax' );
-}
-
 if ( ! function_exists( 'spwps_chosen_ajax' ) ) {
 	/**
 	 *
@@ -107,6 +81,13 @@ if ( ! function_exists( 'spwps_chosen_ajax' ) ) {
 
 		if ( empty( $type ) || empty( $term ) ) {
 			wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid term ID.', 'woo-product-slider' ) ) );
+		}
+
+		// Only the option sources field_data() handles by name. It calls any other
+		// type as a PHP function, which must never be named by the request.
+		$allowed_types = array( 'page', 'pages', 'post', 'posts', 'category', 'categories', 'tag', 'tags', 'menu', 'menus', 'user', 'users', 'role', 'roles', 'post_type', 'post_types' );
+		if ( ! in_array( $type, $allowed_types, true ) ) {
+			wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid type.', 'woo-product-slider' ) ) );
 		}
 
 		$capability = apply_filters( 'spwps_chosen_ajax_capability', 'manage_options' );
